@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://data.voice-ai-newsletter.krisp.ai/sitemap.xml

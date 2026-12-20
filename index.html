@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice AI Newsletter Open Data: 8 live voice AI trackers</title>
+<meta name="description" content="Open datasets behind the 8 live Voice AI Newsletter trackers: searchable tables plus CSV and JSON downloads for STT, TTS, speech-to-speech, funding, voice agent platforms, open-weight models, deepfake detection and events.">
+<link rel="canonical" href="https://data.voice-ai-newsletter.krisp.ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voice AI Newsletter Data">
+<meta property="og:title" content="Voice AI Newsletter Open Data: 8 live voice AI trackers">
+<meta property="og:description" content="Open datasets behind the 8 live Voice AI Newsletter trackers: searchable tables plus CSV and JSON downloads for STT, TTS, speech-to-speech, funding, voice agent platforms, open-weight models, deepfake detection and events.">
+<meta property="og:url" content="https://data.voice-ai-newsletter.krisp.ai/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<style>
+:root{--ink:#15171a;--muted:#5b6270;--line:#e3e5ea;--bg:#fff;--soft:#f6f7f9;--accent:#1f4fd1;--accent-ink:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+code{font-size:13.5px;background:var(--soft);padding:1px 5px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.site-head{border-bottom:1px solid var(--line);background:#fff}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);font-size:17px;letter-spacing:-.01em}
+.brand span{color:var(--muted);font-weight:500}
+.btn{display:inline-block;padding:8px 14px;border-radius:8px;font-weight:600;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);white-space:nowrap}
+.btn:hover{text-decoration:none;border-color:#c5c9d3}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:22px 0 8px}
+h2{font-size:20px;margin:28px 0 10px;letter-spacing:-.01em}
+.lead{color:var(--muted);font-size:17px;margin:0 0 14px;max-width:820px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 14px}
+.topbar{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0 16px;display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;font-size:15px}
+.topbar .grow{flex:1 1 260px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.actions input[type=search]{flex:1 1 260px;min-width:200px;padding:9px 12px;border:1px solid #cfd3db;border-radius:8px;font-size:15px}
+.count{color:var(--muted);font-size:14px}
+.tablewrap{overflow:auto;max-height:78vh;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+td.long{white-space:normal;min-width:220px;max-width:380px}
+thead th{position:sticky;top:0;background:#f0f2f6;z-index:3;font-weight:600;border-bottom:2px solid #d5d9e0;cursor:pointer;user-select:none}
+thead th:hover{background:#e6e9f0}
+thead th .arrow{color:var(--accent);font-size:11px;margin-left:3px}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f1f4fb}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.key{font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin:18px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.card h2{margin:0;font-size:18px}.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card .stats{font-size:14px;color:var(--ink)}
+.card .links{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;margin-top:auto;padding-top:6px}
+.nav-trackers{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+.nav-trackers a{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13.5px;color:var(--ink);background:#fff}
+.nav-trackers a.cur{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 30px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:space-between}
+@media (max-width:640px){h1{font-size:24px}.wrap{padding:0 14px}.lead{font-size:15.5px}th,td{padding:6px 8px}.tablewrap{max-height:72vh}.cards{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DataCatalog","name":"Voice AI Newsletter Open Data","description":"Open, machine-readable datasets behind the live Voice AI Newsletter trackers.","url":"https://data.voice-ai-newsletter.krisp.ai/","publisher":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"dataset":[{"@type":"Dataset","name":"Real-time Speech-to-Text (STT) Tracker","description":"List price per audio hour, latency and accuracy for real-time speech-to-text models, compared across public benchmarks.","url":"https://data.voice-ai-newsletter.krisp.ai/stt/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-text-tracker","dateModified":"2026-12-20","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/stt.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/stt.json"}]},{"@type":"Dataset","name":"Real-time Text-to-Speech (TTS) Tracker","description":"List price, time to first audio and quality scores for real-time text-to-speech models across public benchmarks.","url":"https://data.voice-ai-newsletter.krisp.ai/tts/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/real-time-text-to-speech-tracker","dateModified":"2026-12-20","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/tts.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/tts.json"}]},{"@type":"Dataset","name":"Real-time Speech-to-Speech (S2S) Tracker","description":"List price per conversation hour, time to first audio and quality scores for real-time speech-to-speech models across public benchmarks.","url":"https://data.voice-ai-newsletter.krisp.ai/s2s/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-speech-tracker","dateModified":"2026-12-20","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/s2s.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/s2s.json"}]},{"@type":"Dataset","name":"Voice AI Funding Tracker (2026)","description":"Every disclosed 2026 voice AI funding round, with amounts, lead investors, valuations, layer and source.","url":"https://data.voice-ai-newsletter.krisp.ai/funding/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/voice-ai-funding-2026","dateModified":"2026-12-17","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/funding.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/funding.json"}]},{"@type":"Dataset","name":"Real-time Voice Agent Platforms Tracker","description":"Platform fees, estimated all-in cost per minute, latency and quality scores for voice agent platforms across public benchmarks.","url":"https://data.voice-ai-newsletter.krisp.ai/voice-agents/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/real-time-voice-agent-platforms-tracker","dateModified":"2026-12-19","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/voice-agents.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/voice-agents.json"}]},{"@type":"Dataset","name":"Open-Weight Voice Models Tracker","description":"License, commercial use, model size, streaming support and benchmark scores for open-weight STT, TTS, speech-to-speech, VAD and turn detection models.","url":"https://data.voice-ai-newsletter.krisp.ai/open-weight/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/open-weight-voice-models-tracker","dateModified":"2026-12-19","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/open-weight.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/open-weight.json"}]},{"@type":"Dataset","name":"Real-time Voice Deepfake Detection Tracker","description":"List pricing, latency, telephony robustness and accuracy for commercial and open-weight voice deepfake detectors across public benchmarks.","url":"https://data.voice-ai-newsletter.krisp.ai/voice-deepfake/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/real-time-voice-deepfake-detection-tracker","dateModified":"2026-12-20","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/voice-deepfake.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/voice-deepfake.json"}]},{"@type":"Dataset","name":"Live Voice AI Events Calendar (2027)","description":"Verified 2027 Voice AI conferences, developer summits, speech research venues and contact center events worldwide.","url":"https://data.voice-ai-newsletter.krisp.ai/events/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/live-voice-ai-events-calendar","dateModified":"2026-12-19","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/events.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/events.json"}]}]}</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/">Voice AI Newsletter <span>Data</span></a>
+<div><a class="btn" href="https://voice-ai-newsletter.krisp.ai">Newsletter</a> <a class="btn primary" href="https://voice-ai-newsletter.krisp.ai/subscribe">Subscribe</a></div>
+</div></header>
+<main class="wrap">
+<h1>Voice AI Newsletter Open Data</h1>
+<p class="lead">The data behind the 8 live Voice AI Newsletter trackers, as searchable, sortable HTML tables with free CSV and JSON downloads. Updated every Monday.</p>
+<p class="meta">8 datasets · 541 rows · Last updated Dec 20, 2026</p>
+<div class="topbar"><div class="grow">Weekly analysis, charts and benchmarks: <a href="https://voice-ai-newsletter.krisp.ai"><strong>Voice AI Newsletter</strong></a></div>
+<a class="btn primary" href="https://voice-ai-newsletter.krisp.ai/subscribe">Subscribe to Voice AI Newsletter</a></div>
+<div class="cards">
+<article class="card">
+<h2><a href="/stt/">Real-time Speech-to-Text (STT) Tracker</a></h2>
+<p>List price per audio hour, latency and accuracy for real-time speech-to-text models, compared across public benchmarks.</p>
+<div class="stats"><strong>79</strong> models · updated Dec 20, 2026</div>
+<div class="links"><a href="/stt/"><strong>Open table</strong></a><a href="/data/stt.csv" download>CSV</a><a href="/data/stt.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-text-tracker">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/tts/">Real-time Text-to-Speech (TTS) Tracker</a></h2>
+<p>List price, time to first audio and quality scores for real-time text-to-speech models across public benchmarks.</p>
+<div class="stats"><strong>97</strong> models · updated Dec 20, 2026</div>
+<div class="links"><a href="/tts/"><strong>Open table</strong></a><a href="/data/tts.csv" download>CSV</a><a href="/data/tts.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/real-time-text-to-speech-tracker">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/s2s/">Real-time Speech-to-Speech (S2S) Tracker</a></h2>
+<p>List price per conversation hour, time to first audio and quality scores for real-time speech-to-speech models across public benchmarks.</p>
+<div class="stats"><strong>67</strong> models · updated Dec 20, 2026</div>
+<div class="links"><a href="/s2s/"><strong>Open table</strong></a><a href="/data/s2s.csv" download>CSV</a><a href="/data/s2s.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-speech-tracker">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/funding/">Voice AI Funding Tracker (2026)</a></h2>
+<p>Every disclosed 2026 voice AI funding round, with amounts, lead investors, valuations, layer and source.</p>
+<div class="stats"><strong>106</strong> rounds · updated Dec 17, 2026</div>
+<div class="links"><a href="/funding/"><strong>Open table</strong></a><a href="/data/funding.csv" download>CSV</a><a href="/data/funding.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/voice-ai-funding-2026">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/voice-agents/">Real-time Voice Agent Platforms Tracker</a></h2>
+<p>Platform fees, estimated all-in cost per minute, latency and quality scores for voice agent platforms across public benchmarks.</p>
+<div class="stats"><strong>34</strong> platforms · updated Dec 19, 2026</div>
+<div class="links"><a href="/voice-agents/"><strong>Open table</strong></a><a href="/data/voice-agents.csv" download>CSV</a><a href="/data/voice-agents.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/real-time-voice-agent-platforms-tracker">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/open-weight/">Open-Weight Voice Models Tracker</a></h2>
+<p>License, commercial use, model size, streaming support and benchmark scores for open-weight STT, TTS, speech-to-speech, VAD and turn detection models.</p>
+<div class="stats"><strong>85</strong> models · updated Dec 19, 2026</div>
+<div class="links"><a href="/open-weight/"><strong>Open table</strong></a><a href="/data/open-weight.csv" download>CSV</a><a href="/data/open-weight.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/open-weight-voice-models-tracker">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/voice-deepfake/">Real-time Voice Deepfake Detection Tracker</a></h2>
+<p>List pricing, latency, telephony robustness and accuracy for commercial and open-weight voice deepfake detectors across public benchmarks.</p>
+<div class="stats"><strong>35</strong> detectors · updated Dec 20, 2026</div>
+<div class="links"><a href="/voice-deepfake/"><strong>Open table</strong></a><a href="/data/voice-deepfake.csv" download>CSV</a><a href="/data/voice-deepfake.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/real-time-voice-deepfake-detection-tracker">Analysis on Voice AI Newsletter</a></div>
+</article>
+<article class="card">
+<h2><a href="/events/">Live Voice AI Events Calendar (2027)</a></h2>
+<p>Verified 2027 Voice AI conferences, developer summits, speech research venues and contact center events worldwide.</p>
+<div class="stats"><strong>38</strong> events · updated Dec 19, 2026</div>
+<div class="links"><a href="/events/"><strong>Open table</strong></a><a href="/data/events.csv" download>CSV</a><a href="/data/events.json" download>JSON</a><a href="https://voice-ai-newsletter.krisp.ai/p/live-voice-ai-events-calendar">Analysis on Voice AI Newsletter</a></div>
+</article>
+</div>
+<h2>Using the data</h2>
+<p>Every table is plain HTML, so it can be read without JavaScript. Download the raw files at <code>/data/&lt;dataset&gt;.csv</code> and <code>/data/&lt;dataset&gt;.json</code>. If you use the data, please cite Voice AI Newsletter and link to the matching tracker article.</p>
+</main>
+<footer><div class="wrap">
+<div>Voice AI Newsletter open data. Free to use with attribution to <a href="https://voice-ai-newsletter.krisp.ai">Voice AI Newsletter</a>.</div>
+<div><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a> · <a href="https://voice-ai-newsletter.krisp.ai/subscribe">Subscribe</a></div>
+</div></footer>
+</body>
+</html>
