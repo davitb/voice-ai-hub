@@ -2,6 +2,10 @@
 
 **The Voice AI Frontier Index** is an open, reproducible cross-benchmark rating of voice AI models, published by [Voice AI Newsletter](https://voice-ai-newsletter.krisp.ai/). It combines independent public leaderboards into one Equal-Weighted Bradley-Terry ELO per model, with 95% bootstrap confidence intervals, statistical tie tiers, and price and latency Pareto frontiers.
 
+![The Voice AI Frontier Index](frontier-card.png)
+
+*Full leaderboard charts, 95% confidence intervals, and price/latency Pareto frontiers are published weekly in the [Voice AI Newsletter](https://voice-ai-newsletter.krisp.ai/s/industry-tracker).*
+
 Every voice AI lab claims #1 on whichever benchmark flatters it most. The index answers with a single score built only from **independent** boards, computed by code anyone can run and check.
 
 Three categories qualify today, each with 9 independent boards:
