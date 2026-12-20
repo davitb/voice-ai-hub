@@ -6,6 +6,11 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://data.voice-ai-newsletter.krisp.ai/frontier-index/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://data.voice-ai-newsletter.krisp.ai/stt/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>

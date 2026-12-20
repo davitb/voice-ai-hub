@@ -11,6 +11,7 @@ All datasets are refreshed every Monday.
 - Code and docs: [frontier-index/](frontier-index/) ([README](frontier-index/README.md))
 - Reproduce: `pip install -r frontier-index/requirements.txt && python frontier-index/run_frontier_bt.py`
 - Latest results: [frontier_index_latest.json](frontier-index/results/frontier_index_latest.json)
+- Data hub page: [https://data.voice-ai-newsletter.krisp.ai/frontier-index/](https://data.voice-ai-newsletter.krisp.ai/frontier-index/)
 - License: MIT for code, CC BY 4.0 for data and results
 
 ## Datasets
