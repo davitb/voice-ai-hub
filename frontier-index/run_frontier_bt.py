@@ -38,7 +38,7 @@ REPO_ROOT = os.path.dirname(HERE)
 SCALE = 400.0 / np.log(10.0)   # Chatbot Arena ELO scale
 LAM = 1e-6                     # L2 penalty on log-strengths
 NBOOT = 1000                   # paired bootstrap resamples
-SEED = 42                      # bootstrap random seed
+SEED = 20261220                      # bootstrap random seed
 MIN_COV = 3                    # main leaderboard: scored on at least 3 indexed boards
 FIELD_AVG = 1000.0
 DEFAULT_UPDATED_AT = "2026-12-20"
@@ -61,11 +61,11 @@ CATEGORIES = {
         label="full",
         boards=[
             ("Artificial Analysis Streaming WER", "aa_wer_dec18", -1),
-            ("Bluejay Labs MISTT", "bluejay_wer", -1),
             ("Coval STT", "coval_wer", -1),
-            ("Cekura (TestMu AI) STT", "testmu_cekura_elo", +1),
+            ("Bluejay Labs MISTT", "bluejay_wer", -1),
             ("Voice Arena US EN", "voicearena_oiwer", -1),
             ("ISSEN Multilingual", "issen_meaning_score", +1),
+            ("Cekura (TestMu AI) STT", "testmu_cekura_elo", +1),
             ("Roark Live Bench v1.4 STT", "roark_score", +1),
             ("Real-STT Bench Streaming", "real_stt_wer", -1),
             ("Pipecat STT Benchmark", "pipecat_semantic_wer", -1),
@@ -88,12 +88,12 @@ CATEGORIES = {
         boards=[
             ("Artificial Analysis Speech Arena", "elo_aa", +1),
             ("AA Controlled Voice Arena", "aa_controlled_elo", +1),
-            ("Cekura (TestMu AI) TTS", "testmu_acc_pct", +1),
-            ("Coval TTS", "coval_wer", -1),
             ("Voice Arena US EN", "va_elo", +1),
             ("Voice Arena Turing TTS", "va_turing_pct", +1),
+            ("Coval TTS", "coval_wer", -1),
             ("HF TTS Arena V2", "hf_elo", +1),
             ("Seed-TTS-Eval", "seed_en_wer", -1),
+            ("Cekura (TestMu AI) TTS", "testmu_acc_pct", +1),
             ("Vals AI Multilingual Healthcare TTS", "vals_health_tts_pct", +1),
         ],
         sensitivity_boards=[
@@ -115,8 +115,8 @@ CATEGORIES = {
             ("AA Full-Duplex Bench", "aa_fdb", +1),
             ("AA tau-Voice", "aa_tau", +1),
             ("AA Speech Agent Arena", "arena_elo", +1),
-            ("Cekura S2S Real Calls", "cekura_elo", +1),
             ("Bluejay Labs MIVAS", "mivas_pass5", +1),
+            ("Cekura S2S Real Calls", "cekura_elo", +1),
             ("Roark Live Bench v1.4 S2S", "roark_s2s_score", +1),
             ("EQ Arena Voice Delivery", "eq_voice_delivery_pct", +1),
             ("EQ Arena Listener Bench", "eq_listener_pct", +1),

@@ -55,7 +55,7 @@ The run is deterministic (fixed bootstrap seed), so every rerun on the same CSVs
 
 **95% confidence intervals and statistical ties.**
 
-- 1,000 paired bootstrap resamples redraw the matches within each board (seed 42).
+- 1,000 paired bootstrap resamples redraw the matches within each board (seed 20261220).
 - Following LMSYS Chatbot Arena, a model is statistically tied with #1 when the 95% CI of its paired ELO gap to #1 includes zero.
 
 **Leaderboard tiers.**
@@ -85,11 +85,11 @@ The run is deterministic (fixed bootstrap seed), so every rerun on the same CSVs
 **STT (9)**
 
 - Artificial Analysis Streaming WER
-- Bluejay Labs MISTT
 - Coval STT
-- Cekura (TestMu AI) STT
+- Bluejay Labs MISTT
 - Voice Arena US EN
 - ISSEN Multilingual
+- Cekura (TestMu AI) STT
 - Roark Live Bench v1.4 STT
 - Real-STT Bench Streaming
 - Pipecat STT Benchmark
@@ -98,12 +98,12 @@ The run is deterministic (fixed bootstrap seed), so every rerun on the same CSVs
 
 - Artificial Analysis Speech Arena
 - AA Controlled Voice Arena
-- Cekura (TestMu AI) TTS
-- Coval TTS
 - Voice Arena US EN
 - Voice Arena Turing TTS
+- Coval TTS
 - HF TTS Arena V2
 - Seed-TTS-Eval
+- Cekura (TestMu AI) TTS
 - Vals AI Multilingual Healthcare TTS
 
 **S2S (9)**
@@ -112,8 +112,8 @@ The run is deterministic (fixed bootstrap seed), so every rerun on the same CSVs
 - AA Full-Duplex Bench
 - AA tau-Voice
 - AA Speech Agent Arena
-- Cekura S2S Real Calls
 - Bluejay Labs MIVAS
+- Cekura S2S Real Calls
 - Roark Live Bench v1.4 S2S
 - EQ Arena Voice Delivery
 - EQ Arena Listener Bench
