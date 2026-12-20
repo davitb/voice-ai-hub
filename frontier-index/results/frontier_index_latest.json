@@ -1,0 +1,513 @@
+{
+  "title": "The Voice AI Frontier Index",
+  "publisher": "Voice AI Newsletter",
+  "url": "https://voice-ai-newsletter.krisp.ai/",
+  "code": "https://github.com/davitb/voice-ai-hub/tree/main/frontier-index",
+  "updated_at": "2026-12-20",
+  "method": {
+    "rating": "Equal-Weighted Bradley-Terry",
+    "lambda_l2": 1e-06,
+    "elo_scale": "1000 + 400 / ln(10) * beta",
+    "field_average": 1000.0,
+    "bootstrap_resamples": 1000,
+    "bootstrap_seed": 42,
+    "main_leaderboard_min_boards": 3,
+    "watchlist_boards": 2,
+    "card_definitions": {
+      "best_quality": "#1 Frontier ELO on the main leaderboard",
+      "best_value": "highest (ELO - 1,000) / price among models on the price Pareto frontier with ELO >= 1,000 and a lower price than #1",
+      "fastest": "lowest measured latency on the latency Pareto frontier with ELO >= 1,000"
+    }
+  },
+  "excluded_vendor_run_boards": [
+    "Deepgram",
+    "AssemblyAI",
+    "Smallest.ai",
+    "Hume AI",
+    "Speko",
+    "Modulate",
+    "Omi"
+  ],
+  "excluded_reaggregators": [
+    "Ridge Voice",
+    "TrustTheBench"
+  ],
+  "license": {
+    "code": "MIT",
+    "data": "CC BY 4.0"
+  },
+  "categories": {
+    "stt": {
+      "name": "Speech-to-Text (STT)",
+      "tracker": "https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-text-tracker",
+      "n_boards": 9,
+      "boards": [
+        "Artificial Analysis Streaming WER",
+        "Bluejay Labs MISTT",
+        "Coval STT",
+        "Cekura (TestMu AI) STT",
+        "Voice Arena US EN",
+        "ISSEN Multilingual",
+        "Roark Live Bench v1.4 STT",
+        "Real-STT Bench Streaming",
+        "Pipecat STT Benchmark"
+      ],
+      "sensitivity_only_boards": [
+        "HF Open ASR avg WER",
+        "Multilingual ASR avg error"
+      ],
+      "n_main": 27,
+      "n_watchlist": 14,
+      "price_unit": "USD per audio hour",
+      "latency_unit": "ms, Artificial Analysis streaming time to final transcript",
+      "winners": {
+        "best_quality": {
+          "model": "Microsoft AI MAI-Transcribe-2-Streaming",
+          "elo": 2086,
+          "boards_covered": "3/9",
+          "statistically_tied_with_top": [
+            "Zoom Scribe V2.1 Pro Live",
+            "AirCaps AI Live-1"
+          ]
+        },
+        "best_value": {
+          "model": "Soniox stt-rt-v6",
+          "elo": 1507,
+          "price_usd_per_hour": 0.12,
+          "value_score_elo_above_1000_per_usd": 4226.6
+        },
+        "fastest": {
+          "model": "Inworld Realtime STT-1",
+          "elo": 1145,
+          "latency_ms": 71
+        }
+      },
+      "top_ranked": [
+        {
+          "rank": 1,
+          "model": "Microsoft AI MAI-Transcribe-2-Streaming",
+          "elo": 2086,
+          "ci_low": 1960,
+          "ci_high": 3089,
+          "boards_covered": "3/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": null,
+          "latency_ms": 128
+        },
+        {
+          "rank": 2,
+          "model": "Zoom Scribe V2.1 Pro Live",
+          "elo": 1922,
+          "ci_low": 1781,
+          "ci_high": 3731,
+          "boards_covered": "3/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 0.4,
+          "latency_ms": 660
+        },
+        {
+          "rank": 3,
+          "model": "Fish Audio Transcribe Stream 2",
+          "elo": 1787,
+          "ci_low": 1628,
+          "ci_high": 2031,
+          "boards_covered": "3/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.26,
+          "latency_ms": null
+        },
+        {
+          "rank": 4,
+          "model": "AirCaps AI Live-1",
+          "elo": 1641,
+          "ci_low": 1490,
+          "ci_high": 2270,
+          "boards_covered": "4/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 0.2,
+          "latency_ms": null
+        },
+        {
+          "rank": 5,
+          "model": "Reson8 Rumble-2 (Realtime)",
+          "elo": 1558,
+          "ci_low": 1459,
+          "ci_high": 1739,
+          "boards_covered": "5/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.259,
+          "latency_ms": 131
+        },
+        {
+          "rank": 6,
+          "model": "Google Gemini Transcribe Live 1",
+          "elo": 1544,
+          "ci_low": 1416,
+          "ci_high": 1807,
+          "boards_covered": "4/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.384,
+          "latency_ms": 330
+        },
+        {
+          "rank": 7,
+          "model": "Soniox stt-rt-v6",
+          "elo": 1507,
+          "ci_low": 1369,
+          "ci_high": 1680,
+          "boards_covered": "6/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.12,
+          "latency_ms": 80
+        },
+        {
+          "rank": 8,
+          "model": "AssemblyAI-STT-3.7-Realtime-Agent",
+          "elo": 1500,
+          "ci_low": 1387,
+          "ci_high": 1671,
+          "boards_covered": "8/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.45,
+          "latency_ms": 101
+        },
+        {
+          "rank": 9,
+          "model": "Zoom Scribe Live (Standard)",
+          "elo": 1408,
+          "ci_low": 1273,
+          "ci_high": 1581,
+          "boards_covered": "4/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.25,
+          "latency_ms": 205
+        },
+        {
+          "rank": 10,
+          "model": "ElevenLabs Scribe v3 Live",
+          "elo": 1377,
+          "ci_low": 1237,
+          "ci_high": 1572,
+          "boards_covered": "7/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.22,
+          "latency_ms": 81
+        }
+      ]
+    },
+    "tts": {
+      "name": "Text-to-Speech (TTS)",
+      "tracker": "https://voice-ai-newsletter.krisp.ai/p/real-time-text-to-speech-tracker",
+      "n_boards": 9,
+      "boards": [
+        "Artificial Analysis Speech Arena",
+        "AA Controlled Voice Arena",
+        "Cekura (TestMu AI) TTS",
+        "Coval TTS",
+        "Voice Arena US EN",
+        "Voice Arena Turing TTS",
+        "HF TTS Arena V2",
+        "Seed-TTS-Eval",
+        "Vals AI Multilingual Healthcare TTS"
+      ],
+      "sensitivity_only_boards": [
+        "Roark Live Bench v1.4 TTS"
+      ],
+      "n_main": 33,
+      "n_watchlist": 9,
+      "price_unit": "USD per audio hour",
+      "latency_unit": "ms, Artificial Analysis time to first audio (Coval p50 time to first audio if AA is missing)",
+      "winners": {
+        "best_quality": {
+          "model": "Google Gemini 3.8 Flash TTS (preview)",
+          "elo": 1561,
+          "boards_covered": "6/9",
+          "statistically_tied_with_top": [
+            "Google Gemini 3.8 Flash-Lite TTS (preview)",
+            "Alibaba Qwen-Audio-3.1-TTS-Plus"
+          ]
+        },
+        "best_value": {
+          "model": "Mistral Voxtral Mini TTS 3",
+          "elo": 1342,
+          "price_usd_per_hour": 0.65,
+          "value_score_elo_above_1000_per_usd": 526.4
+        },
+        "fastest": {
+          "model": "Gradium TTS",
+          "elo": 1148,
+          "latency_ms": 76
+        }
+      },
+      "top_ranked": [
+        {
+          "rank": 1,
+          "model": "Google Gemini 3.8 Flash TTS (preview)",
+          "elo": 1561,
+          "ci_low": 1485,
+          "ci_high": 1733,
+          "boards_covered": "6/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 1.633,
+          "latency_ms": 590
+        },
+        {
+          "rank": 2,
+          "model": "Google Gemini 3.8 Flash-Lite TTS (preview)",
+          "elo": 1545,
+          "ci_low": 1478,
+          "ci_high": 1727,
+          "boards_covered": "6/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 1.093,
+          "latency_ms": 286
+        },
+        {
+          "rank": 3,
+          "model": "Alibaba Qwen-Audio-3.1-TTS-Plus",
+          "elo": 1424,
+          "ci_low": 1304,
+          "ci_high": 1716,
+          "boards_covered": "3/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 1.5,
+          "latency_ms": null
+        },
+        {
+          "rank": 4,
+          "model": "ElevenLabs Eleven v4",
+          "elo": 1401,
+          "ci_low": 1345,
+          "ci_high": 1583,
+          "boards_covered": "6/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 4.0,
+          "latency_ms": null
+        },
+        {
+          "rank": 5,
+          "model": "Fish Audio S3 Pro",
+          "elo": 1373,
+          "ci_low": 1286,
+          "ci_high": 1582,
+          "boards_covered": "3/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.75,
+          "latency_ms": null
+        },
+        {
+          "rank": 6,
+          "model": "Smallest.ai Lightning v3.1 Pro",
+          "elo": 1349,
+          "ci_low": 1262,
+          "ci_high": 1547,
+          "boards_covered": "5/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.975,
+          "latency_ms": 187
+        },
+        {
+          "rank": 7,
+          "model": "Ant Group Ming-3.0-tts",
+          "elo": 1348,
+          "ci_low": 1252,
+          "ci_high": 1540,
+          "boards_covered": "3/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": null,
+          "latency_ms": 3653
+        },
+        {
+          "rank": 8,
+          "model": "MiniMax Speech 2.8 HD",
+          "elo": 1346,
+          "ci_low": 1229,
+          "ci_high": 1548,
+          "boards_covered": "4/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 5.0,
+          "latency_ms": 448
+        },
+        {
+          "rank": 9,
+          "model": "Mistral Voxtral Mini TTS 3",
+          "elo": 1342,
+          "ci_low": 1241,
+          "ci_high": 1516,
+          "boards_covered": "4/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.65,
+          "latency_ms": 536
+        },
+        {
+          "rank": 10,
+          "model": "ElevenLabs Eleven v4 Turbo",
+          "elo": 1336,
+          "ci_low": 1284,
+          "ci_high": 1502,
+          "boards_covered": "7/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 2.0,
+          "latency_ms": 188
+        }
+      ]
+    },
+    "s2s": {
+      "name": "Speech-to-Speech (S2S)",
+      "tracker": "https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-speech-tracker",
+      "n_boards": 9,
+      "boards": [
+        "Artificial Analysis Big Bench Audio",
+        "AA Full-Duplex Bench",
+        "AA tau-Voice",
+        "AA Speech Agent Arena",
+        "Cekura S2S Real Calls",
+        "Bluejay Labs MIVAS",
+        "Roark Live Bench v1.4 S2S",
+        "EQ Arena Voice Delivery",
+        "EQ Arena Listener Bench"
+      ],
+      "sensitivity_only_boards": [],
+      "n_main": 28,
+      "n_watchlist": 12,
+      "price_unit": "USD per conversation hour",
+      "latency_unit": "ms, Artificial Analysis time to first audio",
+      "winners": {
+        "best_quality": {
+          "model": "xAI Grok Voice 3.0",
+          "elo": 1390,
+          "boards_covered": "9/9",
+          "statistically_tied_with_top": [
+            "OpenAI gpt-live-1.2 (Astra, high)",
+            "Meta Muse Realtime Voice",
+            "Phonic-1.1 (High)",
+            "Google Gemini Live Duplex 1 (Medium)"
+          ]
+        },
+        "best_value": {
+          "model": "Google Gemini Live 1 (High)",
+          "elo": 1278,
+          "price_usd_per_hour": 0.69,
+          "value_score_elo_above_1000_per_usd": 403.4
+        },
+        "fastest": {
+          "model": "KRAFTON Raon SpeechChat",
+          "elo": 1029,
+          "latency_ms": 44
+        }
+      },
+      "top_ranked": [
+        {
+          "rank": 1,
+          "model": "xAI Grok Voice 3.0",
+          "elo": 1390,
+          "ci_low": 1303,
+          "ci_high": 1516,
+          "boards_covered": "9/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 4.8,
+          "latency_ms": 814
+        },
+        {
+          "rank": 2,
+          "model": "OpenAI gpt-live-1.2 (Astra, high)",
+          "elo": 1371,
+          "ci_low": 1280,
+          "ci_high": 1486,
+          "boards_covered": "6/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 3.0,
+          "latency_ms": 1395
+        },
+        {
+          "rank": 3,
+          "model": "Meta Muse Realtime Voice",
+          "elo": 1314,
+          "ci_low": 1236,
+          "ci_high": 1423,
+          "boards_covered": "6/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 1.2,
+          "latency_ms": 877
+        },
+        {
+          "rank": 4,
+          "model": "Phonic-1.1 (High)",
+          "elo": 1306,
+          "ci_low": 1220,
+          "ci_high": 1435,
+          "boards_covered": "7/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 4.2,
+          "latency_ms": 796
+        },
+        {
+          "rank": 5,
+          "model": "Google Gemini Live 1 (High)",
+          "elo": 1278,
+          "ci_low": 1194,
+          "ci_high": 1386,
+          "boards_covered": "8/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.69,
+          "latency_ms": 549
+        },
+        {
+          "rank": 6,
+          "model": "Google Gemini Live Duplex 1 (Medium)",
+          "elo": 1272,
+          "ci_low": 1163,
+          "ci_high": 1413,
+          "boards_covered": "7/9",
+          "tied_with_top": true,
+          "price_usd_per_hour": 5.4,
+          "latency_ms": 583
+        },
+        {
+          "rank": 7,
+          "model": "Google Gemini 4 Live (High)",
+          "elo": 1150,
+          "ci_low": 1053,
+          "ci_high": 1253,
+          "boards_covered": "8/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.69,
+          "latency_ms": 406
+        },
+        {
+          "rank": 8,
+          "model": "Fish Audio Realtime1-Mini",
+          "elo": 1124,
+          "ci_low": 1038,
+          "ci_high": 1228,
+          "boards_covered": "5/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 1.2,
+          "latency_ms": 1448
+        },
+        {
+          "rank": 9,
+          "model": "StepFun StepAudio 3 Realtime",
+          "elo": 1109,
+          "ci_low": 990,
+          "ci_high": 1253,
+          "boards_covered": "4/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 5.847,
+          "latency_ms": 8835
+        },
+        {
+          "rank": 10,
+          "model": "OpenAI gpt-realtime-2.1 (High)",
+          "elo": 1105,
+          "ci_low": 1021,
+          "ci_high": 1200,
+          "boards_covered": "7/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 2.88,
+          "latency_ms": 1215
+        }
+      ]
+    }
+  }
+}

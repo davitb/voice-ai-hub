@@ -4,6 +4,15 @@ Open, machine-readable datasets behind the 8 live [Voice AI Newsletter](https://
 Each dataset has a searchable HTML table, the raw CSV and JSON, and a link to the full analysis and charts on the newsletter.
 All datasets are refreshed every Monday.
 
+## The Voice AI Frontier Index
+
+[The Voice AI Frontier Index](frontier-index/) is the open, reproducible cross-benchmark rating behind Voice AI Newsletter's Frontier Index: Equal-Weighted Bradley-Terry ELO across 27 independent boards (9 STT, 9 TTS, 9 S2S), with 95% bootstrap confidence intervals and price and latency Pareto frontiers.
+
+- Code and docs: [frontier-index/](frontier-index/) ([README](frontier-index/README.md))
+- Reproduce: `pip install -r frontier-index/requirements.txt && python frontier-index/run_frontier_bt.py`
+- Latest results: [frontier_index_latest.json](frontier-index/results/frontier_index_latest.json)
+- License: MIT for code, CC BY 4.0 for data and results
+
 ## Datasets
 
 | Dataset | Rows | Table | CSV | JSON | Analysis |
@@ -29,61 +38,61 @@ List price per audio hour, latency and accuracy for real-time speech-to-text mod
 - JSON: https://data.voice-ai-newsletter.krisp.ai/data/stt.json
 - Full analysis and charts: https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-text-tracker
 
-Summary of key columns, all 79 rows (all 54 public columns are in the [HTML table](https://data.voice-ai-newsletter.krisp.ai/stt/) and the CSV):
+Summary of key columns, all 79 rows (all 56 public columns are in the [HTML table](https://data.voice-ai-newsletter.krisp.ai/stt/) and the CSV):
 
 | Provider | Model | List price, USD per audio hour | AA streaming WER (%) | AA time to final (ms) | Coval WER | Bluejay WER | Status |
 |---|---|---|---|---|---|---|---|
-| AssemblyAI | AssemblyAI-STT-3.7-Realtime-Agent | 0.45 | 3.03 | 101 | 1.4 | 3.97 | GA |
+| AssemblyAI | AssemblyAI-STT-3.7-Realtime-Agent | 0.45 | 3.03 | 101.0 | 1.4 | 3.97 | GA |
 | AssemblyAI | AssemblyAI-STT-3.7-Realtime | 0.3 |  |  |  |  | GA |
-| Cartesia | Ink-2 | 0.4 | 2.93 | 136 | 3.4 | 4.02 | GA |
-| Cartesia | Ink Preview | 0.4 | 2.91 | 105 |  | 4.03 | Preview |
-| Deepgram | Flux STT English | 0.462 | 5.34 | 42 | 6.6 | 6.58 | GA |
-| Deepgram | Flux STT Multilingual | 0.468 |  |  | 9 | 7.25 | GA |
-| Deepgram | Nova-3 Monolingual (streaming) | 0.462 | 4.19 | 69 | 5.3 | 5.43 | GA |
-| ElevenLabs | Scribe v3 Live | 0.22 | 2.66 | 81 | 2.8 | 4.33 | GA |
+| Cartesia | Ink-2 | 0.4 | 2.93 | 136.0 | 3.4 | 4.02 | GA |
+| Cartesia | Ink Preview | 0.4 | 2.91 | 105.0 |  | 4.03 | Preview |
+| Deepgram | Flux STT English | 0.462 | 5.34 | 42.0 | 6.6 | 6.58 | GA |
+| Deepgram | Flux STT Multilingual | 0.468 |  |  | 9.0 | 7.25 | GA |
+| Deepgram | Nova-3 Monolingual (streaming) | 0.462 | 4.19 | 69.0 | 5.3 | 5.43 | GA |
+| ElevenLabs | Scribe v3 Live | 0.22 | 2.66 | 81.0 | 2.8 | 4.33 | GA |
 | Fish Audio | Transcribe Stream 2 | 0.26 |  |  |  | 4.39 | GA |
 | Gladia | Solaria-3 (real-time) | 0.41 |  |  | 3.8 |  | GA |
-| Google | Gemini 3.5 Transcribe Live | 0.536 | 2.68 | 351 | 3.1 |  | Previous generation |
-| Google | Gemini Transcribe Live 1 | 0.384 | 2.43 | 330 |  | 3.97 | GA |
+| Google | Gemini 3.5 Transcribe Live | 0.536 | 2.68 | 351.0 | 3.1 |  | Previous generation |
+| Google | Gemini Transcribe Live 1 | 0.384 | 2.43 | 330.0 |  | 3.97 | GA |
 | AirCaps AI | Live-1 | 0.2 |  |  | 1.5 | 3.37 | GA |
-| Google | Chirp 3 (StreamingRecognize) | 0.96 | 4.86 | 1308 | 3.3 | 5.1 | GA |
-| Microsoft AI | MAI-Transcribe-2-Streaming |  | 2.33 | 128 |  | 3.43 | Public preview |
-| Microsoft Azure | Azure Speech real-time STT (standard) | 1.0 | 5.25 | 625 |  | 5.22 | GA |
-| Amazon | Transcribe streaming | 0.6 | 4.96 | 488 |  | 3.81 | GA |
+| Google | Chirp 3 (StreamingRecognize) | 0.96 | 4.86 | 1308.0 | 3.3 | 5.1 | GA |
+| Microsoft AI | MAI-Transcribe-2-Streaming |  | 2.33 | 128.0 |  | 3.43 | Public preview |
+| Microsoft Azure | Azure Speech real-time STT (standard) | 1.0 | 5.25 | 625.0 |  | 5.22 | GA |
+| Amazon | Transcribe streaming | 0.6 | 4.96 | 488.0 |  | 3.81 | GA |
 | Amazon | Transcribe Turbo (streaming) |  |  |  |  | 4.03 | Public preview |
-| Meta | Muse Voice Transcribe | 0.18 | 2.9 | 163 |  | 5.29 | GA |
-| Mistral | Voxtral Mini Transcribe Realtime 3 | 0.48 | 3.32 | 755 |  |  | Public preview |
+| Meta | Muse Voice Transcribe | 0.18 | 2.9 | 163.0 |  | 5.29 | GA |
+| Mistral | Voxtral Mini Transcribe Realtime 3 | 0.48 | 3.32 | 755.0 |  |  | Public preview |
 | Mistral | Voxtral Mini 4B Realtime 2602 |  |  |  |  | 7.56 | GA |
-| NVIDIA | Nemotron Speech Streaming EN 0.6B |  | 5.22 | 418 |  |  | GA |
+| NVIDIA | Nemotron Speech Streaming EN 0.6B |  | 5.22 | 418.0 |  |  | GA |
 | NVIDIA | Nemotron 3.5 ASR Streaming 0.6B |  |  |  |  |  | GA |
-| OpenAI | gpt-live-transcribe | 1.02 | 3.85 | 812 |  | 4.96 | GA |
-| OpenAI | gpt-realtime-whisper | 1.02 | 4.68 | 584 | 4.6 | 5.82 | GA |
-| Reson8 | Rumble-2 (Realtime) | 0.259 | 2.71 | 131 | 1.7 | 3.55 | GA |
-| Rev AI | Reverb streaming | 0.2 | 10.12 | 753 |  | 9.67 | GA |
-| Sarvam | Saaras v4 | 0.316 | 3.31 | 422 |  | 3.94 | GA |
-| Smallest.ai | Pulse (realtime) | 0.24 | 4.8 | 132 | 4.5 | 6.05 | GA |
-| Soniox | stt-rt-v6 | 0.12 | 4.35 | 80 | 3.3 |  | GA |
-| Speechmatics | Agent STT (Linden 1) | 0.2 | 4.23 | 157 | 3.5 | 4.6 | GA |
-| xAI (SpaceXAI) | Grok Voice Transcribe 2.0 | 0.2 | 2.54 | 490 | 4.3 | 4.84 | GA |
-| Zoom | Scribe V2.1 Pro Live | 0.4 | 2.2 | 660 | 1.2 |  | GA |
-| Alibaba Cloud | Qwen3-ASR-Flash-Realtime | 0.324 | 3.51 | 403 |  | 4.05 | GA |
-| Inworld | Realtime STT-1 | 0.1 | 3.9 | 71 |  | 5.5 | GA |
-| Modulate | English Fast STT (streaming) | 0.05 | 4.51 | 621 |  | 4.96 | GA |
-| Gradium | Gradium STT (realtime) | 0.32 | 7.34 | 300 | 5.7 | 8.84 | GA |
+| OpenAI | gpt-live-transcribe | 1.02 | 3.85 | 812.0 |  | 4.96 | GA |
+| OpenAI | gpt-realtime-whisper | 1.02 | 4.68 | 584.0 | 4.6 | 5.82 | GA |
+| Reson8 | Rumble-2 (Realtime) | 0.259 | 2.71 | 131.0 | 1.7 | 3.55 | GA |
+| Rev AI | Reverb streaming | 0.2 | 10.12 | 753.0 |  | 9.67 | GA |
+| Sarvam | Saaras v4 | 0.316 | 3.31 | 422.0 |  | 3.94 | GA |
+| Smallest.ai | Pulse (realtime) | 0.24 | 4.8 | 132.0 | 4.5 | 6.05 | GA |
+| Soniox | stt-rt-v6 | 0.12 | 4.35 | 80.0 | 3.3 |  | GA |
+| Speechmatics | Agent STT (Linden 1) | 0.2 | 4.23 | 157.0 | 3.5 | 4.6 | GA |
+| xAI (SpaceXAI) | Grok Voice Transcribe 2.0 | 0.2 | 2.54 | 490.0 | 4.3 | 4.84 | GA |
+| Zoom | Scribe V2.1 Pro Live | 0.4 | 2.2 | 660.0 | 1.2 |  | GA |
+| Alibaba Cloud | Qwen3-ASR-Flash-Realtime | 0.324 | 3.51 | 403.0 |  | 4.05 | GA |
+| Inworld | Realtime STT-1 | 0.1 | 3.9 | 71.0 |  | 5.5 | GA |
+| Modulate | English Fast STT (streaming) | 0.05 | 4.51 | 621.0 |  | 4.96 | GA |
+| Gradium | Gradium STT (realtime) | 0.32 | 7.34 | 300.0 | 5.7 | 8.84 | GA |
 | Murf | Finch-Indic (finch_indic_1.0) | 0.12 |  |  |  | 6.46 | GA |
 | Kyutai | STT 1B en/fr |  |  |  |  |  | GA |
-| Sprag | Rhythm Realtime | 0.09375 | 13.97 | 77 |  |  | GA |
-| Alebex | Alebex STT (streaming) | 0.12 | 3.79 | 742 |  | 4.71 | GA |
-| Yoob | Yoob-ASR-Turbo v1 (live stream) | 0.4 | 4.4 | 361 |  |  | GA |
-| Lokutor | Conv 2.0 (streaming STT) | 0.084 | 8.05 | 564 |  |  | GA |
-| StepFun | StepAudio 2.5 ASR Stream | 0.63 | 6.08 | 285 |  | 4.81 | GA |
-| Together AI | NVIDIA Nemotron 3 ASR Streaming 0.6B (hosted) | 0.09 | 7.05 | 70 |  | 6.73 | GA |
-| ElevenLabs | Scribe v2 Realtime | 0.22 | 3.29 | 31 | 3.5 |  | Previous generation |
-| AssemblyAI | Universal-3.6 Pro Realtime | 0.45 | 3.38 | 192 | 1.5 |  | Previous generation (still runs) |
+| Sprag | Rhythm Realtime | 0.09375 | 13.97 | 77.0 |  |  | GA |
+| Alebex | Alebex STT (streaming) | 0.12 | 3.79 | 742.0 |  | 4.71 | GA |
+| Yoob | Yoob-ASR-Turbo v1 (live stream) | 0.4 | 4.4 | 361.0 |  |  | GA |
+| Lokutor | Conv 2.0 (streaming STT) | 0.084 | 8.05 | 564.0 |  |  | GA |
+| StepFun | StepAudio 2.5 ASR Stream | 0.63 | 6.08 | 285.0 |  | 4.81 | GA |
+| Together AI | NVIDIA Nemotron 3 ASR Streaming 0.6B (hosted) | 0.09 | 7.05 | 70.0 |  | 6.73 | GA |
+| ElevenLabs | Scribe v2 Realtime | 0.22 | 3.29 | 31.0 | 3.5 |  | Previous generation |
+| AssemblyAI | Universal-3.6 Pro Realtime | 0.45 | 3.38 | 192.0 | 1.5 |  | Previous generation (still runs) |
 | AssemblyAI | Universal-Streaming English | 0.15 |  |  |  | 8.74 | Deprecated, retires 2027-02-01 |
-| Zoom | Scribe Live (Standard) | 0.25 | 3.55 | 205 | 1.5 | 4.27 | GA |
+| Zoom | Scribe Live (Standard) | 0.25 | 3.55 | 205.0 | 1.5 | 4.27 | GA |
 | Speechmatics | Melia 1 (real-time) | 0.27 |  |  |  |  | GA |
-| Speechmatics | Enhanced (real-time) | 0.54 | 8.05 | 317 |  | 4.61 | GA |
+| Speechmatics | Enhanced (real-time) | 0.54 | 8.05 | 317.0 |  | 4.61 | GA |
 | Speechmatics | Standard (real-time) | 0.3 |  |  |  |  | GA |
 | Speechmatics | Oak 1 (real-time, medical) | 0.31 |  |  |  |  | GA |
 | IBM | Watson Speech to Text (streaming, Plus plan) | 1.2 |  |  |  |  | GA |
@@ -104,7 +113,7 @@ Summary of key columns, all 79 rows (all 54 public columns are in the [HTML tabl
 | Moonshine AI | Moonshine Voice streaming (Tiny / Small / Medium) |  |  |  |  |  | GA |
 | Vosk (Alpha Cephei) | Vosk streaming models (Kaldi) |  |  |  |  |  | GA |
 | Apple | SpeechTranscriber / SpeechAnalyzer (on-device) |  |  |  |  |  | GA |
-| Nari Labs | Qwen3-ASR Fast (realtime) | 0.12 |  |  | 2 |  | GA |
+| Nari Labs | Qwen3-ASR Fast (realtime) | 0.12 |  |  | 2.0 |  | GA |
 | Saidwire | Wire-1 (English streaming) | 0.25 |  |  | 1.6 |  | GA |
 | Bandwidth | Call Intelligence STT (beta) |  |  |  |  |  | Beta |
 | Murf | Finch-Global (finch_global_1.0) | 0.12 |  |  |  | 5.8 | GA |
@@ -123,7 +132,7 @@ List price, time to first audio and quality scores for real-time text-to-speech 
 - JSON: https://data.voice-ai-newsletter.krisp.ai/data/tts.json
 - Full analysis and charts: https://voice-ai-newsletter.krisp.ai/p/real-time-text-to-speech-tracker
 
-Summary of key columns, all 97 rows (all 42 public columns are in the [HTML table](https://data.voice-ai-newsletter.krisp.ai/tts/) and the CSV):
+Summary of key columns, all 97 rows (all 46 public columns are in the [HTML table](https://data.voice-ai-newsletter.krisp.ai/tts/) and the CSV):
 
 | Provider | Model | USD per audio hour | AA time to first audio (ms) | AA ELO | Hume overall | Weights |
 |---|---|---|---|---|---|---|
@@ -235,74 +244,74 @@ List price per conversation hour, time to first audio and quality scores for rea
 - JSON: https://data.voice-ai-newsletter.krisp.ai/data/s2s.json
 - Full analysis and charts: https://voice-ai-newsletter.krisp.ai/p/real-time-speech-to-speech-tracker
 
-Summary of key columns, all 67 rows (all 52 public columns are in the [HTML table](https://data.voice-ai-newsletter.krisp.ai/s2s/) and the CSV):
+Summary of key columns, all 67 rows (all 55 public columns are in the [HTML table](https://data.voice-ai-newsletter.krisp.ai/s2s/) and the CSV):
 
 | Provider | Model | USD per conversation hour | AA time to first audio (ms) | AA Big Bench Audio | Arena ELO | Type |
 |---|---|---|---|---|---|---|
-| Google | Gemini 4 Live (High) | 0.69 | 406 | 97.9 | 1014 | hosted |
-| Google | Gemini Live 1 (High) | 0.69 | 549 | 96.9 | 1022 | hosted |
-| Google | Gemini Live Duplex 1 (Medium) | 5.4 | 583 | 98.3 | 1106 | hosted |
-| Google | Gemini 3.8 Live | 0.69 | 1177 | 91.7 | 1052 | hosted |
-| Google | Gemini 3.8 Live Extended Thinking (High) | 0.69 | 1349 | 97.7 | 901 | hosted |
-| Google | Gemini 3.1 Flash Live (Minimal) | 0.69 | 963 | 71.3 | 1064 | hosted |
-| Google | Gemini 3.1 Flash Live (High) | 0.69 | 2986 | 96.6 | 1048 | hosted |
-| Google | Gemini 2.5 Flash Native Audio | 0.69 | 635 | 68.6 |  | hosted |
-| OpenAI | gpt-realtime-2.1 (High) | 2.88 | 1215 | 95.8 | 954 | hosted |
-| OpenAI | gpt-realtime-2.1 (Minimal) | 2.88 | 972 | 86.8 | 958 | hosted |
-| OpenAI | gpt-realtime-2.1-mini (Minimal) | 0.9 | 852 | 62.7 | 865 | hosted |
-| OpenAI | gpt-realtime-2.1-mini (High) | 0.9 | 4283 | 74.7 |  | hosted |
-| OpenAI | gpt-realtime-1.5 | 2.88 | 809 | 81.4 | 1000 | hosted |
+| Google | Gemini 4 Live (High) | 0.69 | 406.0 | 97.9 | 1014.0 | hosted |
+| Google | Gemini Live 1 (High) | 0.69 | 549.0 | 96.9 | 1022.0 | hosted |
+| Google | Gemini Live Duplex 1 (Medium) | 5.4 | 583.0 | 98.3 | 1106.0 | hosted |
+| Google | Gemini 3.8 Live | 0.69 | 1177.0 | 91.7 | 1052.0 | hosted |
+| Google | Gemini 3.8 Live Extended Thinking (High) | 0.69 | 1349.0 | 97.7 | 901.0 | hosted |
+| Google | Gemini 3.1 Flash Live (Minimal) | 0.69 | 963.0 | 71.3 | 1064.0 | hosted |
+| Google | Gemini 3.1 Flash Live (High) | 0.69 | 2986.0 | 96.6 | 1048.0 | hosted |
+| Google | Gemini 2.5 Flash Native Audio | 0.69 | 635.0 | 68.6 |  | hosted |
+| OpenAI | gpt-realtime-2.1 (High) | 2.88 | 1215.0 | 95.8 | 954.0 | hosted |
+| OpenAI | gpt-realtime-2.1 (Minimal) | 2.88 | 972.0 | 86.8 | 958.0 | hosted |
+| OpenAI | gpt-realtime-2.1-mini (Minimal) | 0.9 | 852.0 | 62.7 | 865.0 | hosted |
+| OpenAI | gpt-realtime-2.1-mini (High) | 0.9 | 4283.0 | 74.7 |  | hosted |
+| OpenAI | gpt-realtime-1.5 | 2.88 | 809.0 | 81.4 | 1000.0 | hosted |
 | OpenAI | gpt-live-1.1 | 3.0 |  |  |  | hosted |
-| OpenAI | gpt-live-1 (Sol, low) | 3.0 | 1236 | 89.0 | 962 | hosted |
-| OpenAI | gpt-live-1 (Astra, medium) | 3.0 | 1343 | 90.1 | 950 | hosted |
-| OpenAI | gpt-realtime-2 (High) | 2.88 | 1140 | 96.6 | 951 | hosted |
-| OpenAI | gpt-realtime-2 (Minimal) | 2.88 | 1120 | 71.8 | 939 | hosted |
-| OpenAI | gpt-realtime (Aug 2025) | 2.88 | 980 | 83.3 | 965 | hosted |
-| OpenAI | gpt-realtime-mini (Oct 2025) |  | 805 | 63.6 | 946 | hosted |
-| OpenAI | gpt-4o-mini-realtime (Dec 2024) |  | 1274 | 68.9 |  | hosted |
-| Amazon | Nova 2.5 Sonic | 0.675 |  |  | 1044 | hosted |
-| Amazon | Nova 2 Sonic | 0.675 | 1140 | 88.1 | 970 | hosted |
-| xAI | Grok Voice 3.0 | 4.8 | 814 | 98.5 | 1059 | hosted |
+| OpenAI | gpt-live-1 (Sol, low) | 3.0 | 1236.0 | 89.0 | 962.0 | hosted |
+| OpenAI | gpt-live-1 (Astra, medium) | 3.0 | 1343.0 | 90.1 | 950.0 | hosted |
+| OpenAI | gpt-realtime-2 (High) | 2.88 | 1140.0 | 96.6 | 951.0 | hosted |
+| OpenAI | gpt-realtime-2 (Minimal) | 2.88 | 1120.0 | 71.8 | 939.0 | hosted |
+| OpenAI | gpt-realtime (Aug 2025) | 2.88 | 980.0 | 83.3 | 965.0 | hosted |
+| OpenAI | gpt-realtime-mini (Oct 2025) |  | 805.0 | 63.6 | 946.0 | hosted |
+| OpenAI | gpt-4o-mini-realtime (Dec 2024) |  | 1274.0 | 68.9 |  | hosted |
+| Amazon | Nova 2.5 Sonic | 0.675 |  |  | 1044.0 | hosted |
+| Amazon | Nova 2 Sonic | 0.675 | 1140.0 | 88.1 | 970.0 | hosted |
+| xAI | Grok Voice 3.0 | 4.8 | 814.0 | 98.5 | 1059.0 | hosted |
 | xAI | Grok Voice 2.0 | 4.8 |  |  |  | hosted |
-| ElevenLabs | Eleven Realtime v1 Max | 4.8 | 567 | 98.8 | 983 | hosted |
-| ElevenLabs | Eleven Realtime v1 Mini | 4.8 | 623 | 75.9 | 972 | hosted |
-| Phonic | Phonic-1.1 (High) | 4.2 | 796 | 99.5 | 1038 | hosted |
-| Phonic | Phonic-1 (High) | 4.2 | 612 | 98.9 | 1021 | hosted |
-| Fish Audio | Realtime1-Mini | 1.2 | 1448 | 99.7 | 999 | hosted |
-| Deepslate | Opal | 6.481 | 439 | 85.0 |  | hosted |
-| Boson AI | Higgs Realtime | 0.489 | 1469 | 68.6 |  | hosted |
+| ElevenLabs | Eleven Realtime v1 Max | 4.8 | 567.0 | 98.8 | 983.0 | hosted |
+| ElevenLabs | Eleven Realtime v1 Mini | 4.8 | 623.0 | 75.9 | 972.0 | hosted |
+| Phonic | Phonic-1.1 (High) | 4.2 | 796.0 | 99.5 | 1038.0 | hosted |
+| Phonic | Phonic-1 (High) | 4.2 | 612.0 | 98.9 | 1021.0 | hosted |
+| Fish Audio | Realtime1-Mini | 1.2 | 1448.0 | 99.7 | 999.0 | hosted |
+| Deepslate | Opal | 6.481 | 439.0 | 85.0 |  | hosted |
+| Boson AI | Higgs Realtime | 0.489 | 1469.0 | 68.6 |  | hosted |
 | Alibaba (Qwen) | Qwen Audio 3.1 Realtime Plus | 0.684 |  |  |  | hosted |
 | Alibaba (Qwen) | Qwen Audio 3.1 Realtime Flash | 0.063 |  |  |  | hosted |
-| Alibaba (Qwen) | Qwen Audio 3.0 Realtime Plus | 0.684 | 1540 | 99.2 | 804 | hosted |
-| Alibaba (Qwen) | Qwen Audio 3.0 Realtime Flash | 0.063 | 1550 | 96.1 | 823 | hosted |
+| Alibaba (Qwen) | Qwen Audio 3.0 Realtime Plus | 0.684 | 1540.0 | 99.2 | 804.0 | hosted |
+| Alibaba (Qwen) | Qwen Audio 3.0 Realtime Flash | 0.063 | 1550.0 | 96.1 | 823.0 | hosted |
 | Alibaba (Qwen) | Qwen3.8 Omni Flash Realtime | 0.054 |  |  |  | hosted |
-| Alibaba (Qwen) | Qwen3.5 Omni Plus Realtime | 1.603 | 2643 | 98.7 | 844 | hosted |
-| Alibaba (Qwen) | Qwen3.5 Omni Flash Realtime | 0.455 | 793 | 59.0 | 806 | hosted |
-| Alibaba (Qwen) | Qwen3 Omni Flash Realtime | 0.511 | 883 | 56.8 |  | hosted |
-| StepFun | StepAudio 3 Realtime | 5.847 | 8835 | 99.7 |  | hosted |
+| Alibaba (Qwen) | Qwen3.5 Omni Plus Realtime | 1.603 | 2643.0 | 98.7 | 844.0 | hosted |
+| Alibaba (Qwen) | Qwen3.5 Omni Flash Realtime | 0.455 | 793.0 | 59.0 | 806.0 | hosted |
+| Alibaba (Qwen) | Qwen3 Omni Flash Realtime | 0.511 | 883.0 | 56.8 |  | hosted |
+| StepFun | StepAudio 3 Realtime | 5.847 | 8835.0 | 99.7 |  | hosted |
 | StepFun | StepAudio 2.5 Realtime |  |  |  |  | hosted |
-| StepFun | Step-Audio R1.1 Realtime |  | 1529 | 97.6 |  | hosted |
+| StepFun | Step-Audio R1.1 Realtime |  | 1529.0 | 97.6 |  | hosted |
 | ByteDance (Volcengine) | Doubao Realtime Voice | 2.159 |  |  |  | hosted |
 | ByteDance (Volcengine) | Doubao Seed Realtime 1.0 | 1.799 |  |  |  | hosted |
 | Zhipu (Z.ai) | GLM-Realtime-Flash | 1.619 |  |  |  | hosted |
 | Zhipu (Z.ai) | GLM-Realtime-Air | 2.698 |  |  |  | hosted |
 | LingX | LingX-Live-1 |  |  |  |  | hosted |
-| Ant Group (inclusionAI) | Ming-3.0-audio-flash |  | 1121 | 99.8 |  | open |
-| KRAFTON | Raon SpeechChat |  | 44 | 57.5 |  | open |
+| Ant Group (inclusionAI) | Ming-3.0-audio-flash |  | 1121.0 | 99.8 |  | open |
+| KRAFTON | Raon SpeechChat |  | 44.0 | 57.5 |  | open |
 | Salesforce | SOV-Omni-1-Mini |  |  | 97.0 |  | open |
 | NVIDIA | PersonaPlex 7B v1 |  |  | 19.1 |  | open |
 | NVIDIA | Nemotron VoiceChat 11B |  |  | 27.0 |  | open |
 | Kyutai | Moshi |  |  | 4.4 |  | open |
 | Cofe AI | FLM-Audio |  |  | 16.0 |  | open |
 | VITA-MLLM | Freeze-Omni |  |  | 33.4 |  | open |
-| Alibaba (Qwen) | Qwen3-Omni-30B-A3B |  | 4816 | 58.7 |  | open |
+| Alibaba (Qwen) | Qwen3-Omni-30B-A3B |  | 4816.0 | 58.7 |  | open |
 | higurashi | Haru-4B |  |  |  |  | open |
 | higurashi | Haru-122B-A10B-Preview |  |  |  |  | open |
 | Adventists AI | Sophon-Realtime v2 29B |  |  |  |  | open |
 | OpenBMB | MiniCPM-o 4.5 |  |  |  |  | open |
 | StepFun | Step-Audio 2 mini |  |  |  |  | open |
-| OpenAI | gpt-live-1.2 (Astra, high) | 3.0 | 1395 | 97.4 | 995 | hosted |
-| Meta | Muse Realtime Voice | 1.2 | 877 | 98.4 | 1052 | hosted |
+| OpenAI | gpt-live-1.2 (Astra, high) | 3.0 | 1395.0 | 97.4 | 995.0 | hosted |
+| Meta | Muse Realtime Voice | 1.2 | 877.0 | 98.4 | 1052.0 | hosted |
 | Rime | Prism | 4.8 |  |  |  | hosted |
 | Resia | Fullplex-1 | 1.5 |  |  |  | hosted |
 | Smallest AI | Hydra v1.1 |  |  |  |  | hosted |
