@@ -60,6 +60,13 @@ td.key{font-weight:600}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 30px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:space-between}
 @media (max-width:640px){h1{font-size:24px}.wrap{padding:0 14px}.lead{font-size:15.5px}th,td{padding:6px 8px}.tablewrap{max-height:72vh}.cards{grid-template-columns:1fr}}
+
+.benchmarks-strip{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 14px;max-width:960px}
+.benchmarks-strip p{margin:0 0 4px}
+.benchmarks-strip strong{color:var(--ink)}
+div.benchmarks-strip{margin:10px 0 14px}
+.fi-feature .benchmarks-strip{margin:2px 0 0;font-size:13.5px}
+.bench-count{font-size:13.5px;color:var(--muted)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","license":"https://creativecommons.org/licenses/by/4.0/","name":"Real-time Voice Deepfake Detection Tracker: open dataset","description":"List pricing, latency, telephony robustness and accuracy for commercial and open-weight voice deepfake detectors across public benchmarks.","url":"https://data.voice-ai-newsletter.krisp.ai/voice-deepfake/","sameAs":"https://voice-ai-newsletter.krisp.ai/p/real-time-voice-deepfake-detection-tracker","isBasedOn":"https://voice-ai-newsletter.krisp.ai/p/real-time-voice-deepfake-detection-tracker","creator":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"publisher":{"@type":"Organization","name":"Voice AI Newsletter","url":"https://voice-ai-newsletter.krisp.ai"},"dateModified":"2026-12-20","isAccessibleForFree":true,"keywords":["voice AI","Deepfake Detection","benchmarks","pricing"],"variableMeasured":["Provider","Product","Category","Price per hour (USD)","Price display","Price note","Minimum audio","Deployment","Telephony","Podonos studio accuracy","Podonos studio FPR","Podonos studio FNR","Podonos studio rejection","Podonos studio latency","Podonos studio RTF","Podonos latency source","Podonos wideband 16 kHz accuracy","Podonos narrowband 8 kHz accuracy","Arena avg EER","Arena pooled EER","In-the-Wild EER","ASVspoof 2021 DF EER","ASVspoof 2021 LA EER","SpoofRadar pooled EER","SpoofRadar accuracy","SpoofRadar macro F1","SpoofRadar XMAD EER","SpoofRadar SpoofCeleb EER","SpoofRadar organization","SpoofRadar type","MLAAD EER","License or tier","URL","Bench URL"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/voice-deepfake.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.voice-ai-newsletter.krisp.ai/data/voice-deepfake.json"}],"includedInDataCatalog":{"@type":"DataCatalog","license":"https://creativecommons.org/licenses/by/4.0/","name":"Voice AI Newsletter Open Data","url":"https://data.voice-ai-newsletter.krisp.ai/"}}</script>
 </head>
@@ -73,6 +80,7 @@ footer .wrap{display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:space-betw
 <h1>Real-time Voice Deepfake Detection Tracker</h1>
 <p class="lead">List pricing, latency, telephony robustness and accuracy for commercial and open-weight voice deepfake detectors across public benchmarks.</p>
 <p class="meta">35 detectors · 34 columns · Last updated Dec 20, 2026 · Refreshed every Monday</p>
+<p class="benchmarks-strip"><strong>Benchmarks (7):</strong> <a href="https://github.com/podonos/audio-dfd-benchmark">Podonos Studio</a> · <a href="https://github.com/podonos/audio-dfd-benchmark#telephony-tracks-new">Podonos Telephony</a> · <a href="https://speech-arena.github.io/">Speech DF Arena</a> · <a href="https://arxiv.org/html/2509.02859">In-the-Wild and ASVspoof 2021 DF</a> · <a href="https://arxiv.org/html/2408.08739">ASVspoof 5 Track 1</a> · <a href="https://tefficlabs.com/spoofradar">SpoofRadar</a> · <a href="https://huggingface.co/datasets/mueller91/MLAAD">MLAAD</a></p>
 <div class="topbar">
 <div class="grow"><a href="https://voice-ai-newsletter.krisp.ai/p/real-time-voice-deepfake-detection-tracker"><strong>Read the full analysis &amp; charts on Voice AI Newsletter &rarr;</strong></a></div>
 <a class="btn primary" href="https://voice-ai-newsletter.krisp.ai/subscribe">Subscribe for Monday updates</a>
