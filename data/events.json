@@ -16,7 +16,7 @@
   "cfp_deadline": "",
   "audience_focus": "Consumer voice hardware, AI wearables, earbuds, and in-car voice",
   "official_url": "https://www.ces.tech/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Major consumer voice hardware launch window"
  },
  {
@@ -36,7 +36,7 @@
   "cfp_deadline": "Closed",
   "audience_focus": "18th annual workshop on speech-in-noise perception and audio enhancement",
   "official_url": "https://2027.speech-in-noise.eu/?p=home",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Held at Universite libre de Bruxelles"
  },
  {
@@ -56,8 +56,28 @@
   "cfp_deadline": "",
   "audience_focus": "Voice agent developers, WebRTC builders, and LiveKit Agents 2.0 launch",
   "official_url": "https://livekit.com/events/devday-2027",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Simultaneous SF and London editions plus livestream"
+ },
+ {
+  "event_id": "EC39",
+  "event_name": "Twilio Voice AI Hackathon",
+  "start_date": "2027-01-25",
+  "end_date": "2027-01-25",
+  "date_display": "Through Jan 25",
+  "quarter": "Q1",
+  "month": "1",
+  "city": "Online",
+  "country": "Global",
+  "region": "Global / Online",
+  "category": "Developer & Vendor Summits",
+  "format": "Online",
+  "registration_status": "Registration open",
+  "cfp_deadline": "",
+  "audience_focus": "Global online voice AI hackathon ($30,000 in cash prizes, 6,000+ participants)",
+  "official_url": "https://twilio.devpost.com/",
+  "verified_date": "2026-12-21",
+  "notes": "Submissions open Dec 1, 2026 through Jan 25, 2027; winners Feb 19"
  },
  {
   "event_id": "EC04",
@@ -76,7 +96,7 @@
   "cfp_deadline": "",
   "audience_focus": "900+ contact center leaders covering voice AI agents and CX operations",
   "official_url": "https://www.customermanagementpractice.com/cmp-events/ccw/orlando/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Hyatt Regency Orlando"
  },
  {
@@ -96,7 +116,7 @@
   "cfp_deadline": "",
   "audience_focus": "Europe's flagship customer service and call center congress and expo",
   "official_url": "https://www.ccw.eu/en/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "ECC Berlin; trade show runs Feb 23-25"
  },
  {
@@ -116,7 +136,7 @@
   "cfp_deadline": "",
   "audience_focus": "Enterprise voice agents built on foundation models (Modev virtual summit)",
   "official_url": "https://www.voicesummit.ai/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "1-4 p.m. ET virtual program"
  },
  {
@@ -136,7 +156,7 @@
   "cfp_deadline": "",
   "audience_focus": "Speech technology researchers and European voice AI builders at TU Delft",
   "official_url": "https://www.voiceaispace.com/events/5th-dutch-speech-tech-day-dust",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Mondai House of AI, TU Delft"
  },
  {
@@ -156,7 +176,7 @@
   "cfp_deadline": "",
   "audience_focus": "Telecom carriers, mobile voice AI, and network-level speech services",
   "official_url": "https://www.mwcbarcelona.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Fira Gran Via, Barcelona"
  },
  {
@@ -176,7 +196,7 @@
   "cfp_deadline": "Closed",
   "audience_focus": "European NLP, spoken dialogue, and multimodal language research",
   "official_url": "https://2027.eacl.org/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "20th Conference of the EACL"
  },
  {
@@ -196,7 +216,7 @@
   "cfp_deadline": "",
   "audience_focus": "AI infrastructure, GPU speech inference, Riva, and real-time voice models",
   "official_url": "https://www.nvidia.com/gtc/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Workshops Mar 14; keynote Mar 15"
  },
  {
@@ -216,7 +236,7 @@
   "cfp_deadline": "",
   "audience_focus": "Conversational AI, voice automation, and enterprise agentic AI teams",
   "official_url": "https://theeuropeanchatbot.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "John McIntyre Conference Centre"
  },
  {
@@ -236,7 +256,7 @@
   "cfp_deadline": "",
   "audience_focus": "VoIP, vCon standard, and real-time voice AI builders (30th anniversary)",
   "official_url": "https://von.tc/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "vCon Voice AI Hackathon Mar 29; main conference Mar 30-Apr 1"
  },
  {
@@ -256,7 +276,7 @@
   "cfp_deadline": "Open",
   "audience_focus": "Open-source telephony, Asterisk, SIP, and voice AI integration developers",
   "official_url": "https://www.asterisk.org/astricon/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Co-located with SCaLE at Pasadena Convention Center"
  },
  {
@@ -276,7 +296,7 @@
   "cfp_deadline": "",
   "audience_focus": "Voice API developers, programmable telephony, and AI customer engagement",
   "official_url": "https://signal.twilio.com/signal27",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Marriott Marquis San Francisco; overlaps Google Cloud Next"
  },
  {
@@ -296,8 +316,48 @@
   "cfp_deadline": "",
   "audience_focus": "Cloud and AI builders using Gemini Live, Vertex AI speech, and CCAI",
   "official_url": "https://cloud.withgoogle.com/next",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Mandalay Bay, Las Vegas"
+ },
+ {
+  "event_id": "EC40",
+  "event_name": "CACES Asia 2027 (Kuala Lumpur)",
+  "start_date": "2027-04-15",
+  "end_date": "2027-04-15",
+  "date_display": "Apr 15",
+  "quarter": "Q2",
+  "month": "4",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "region": "Asia-Pacific",
+  "category": "Voice AI & Speech Tech",
+  "format": "In-person",
+  "registration_status": "Registration open",
+  "cfp_deadline": "",
+  "audience_focus": "3rd annual Conversational AI & CX Summit Asia covering voice automation and LLM CX",
+  "official_url": "https://conversationaltechsummitasia.com/",
+  "verified_date": "2026-12-21",
+  "notes": "Crowne Plaza Kuala Lumpur City Centre"
+ },
+ {
+  "event_id": "EC41",
+  "event_name": "MEF Voice AI Summit Americas",
+  "start_date": "2027-04-20",
+  "end_date": "2027-04-20",
+  "date_display": "Apr 20",
+  "quarter": "Q2",
+  "month": "4",
+  "city": "Miami Beach",
+  "country": "US",
+  "region": "North America",
+  "category": "Voice AI & Speech Tech",
+  "format": "In-person",
+  "registration_status": "Registration open",
+  "cfp_deadline": "",
+  "audience_focus": "Voice AI vendors, mobile carriers, and enterprise buyers (MEF Voice AI Lab HD voice tests)",
+  "official_url": "https://mobileecosystemforum.com/events/voice-ai-summit-amercias/",
+  "verified_date": "2026-12-21",
+  "notes": "Miami Beach Convention Centre"
  },
  {
   "event_id": "EC16",
@@ -316,7 +376,7 @@
   "cfp_deadline": "TBA",
   "audience_focus": "SIP routing, VoIP, WebRTC, and real-time voice infrastructure engineers",
   "official_url": "https://www.kamailioworld.com/k00-next/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "15th edition at Novotel Berlin Mitte"
  },
  {
@@ -336,8 +396,28 @@
   "cfp_deadline": "Closed",
   "audience_focus": "Deep learning, speech representation, and audio foundation model research",
   "official_url": "https://iclr.cc/Conferences/2027",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "15th International Conference on Learning Representations"
+ },
+ {
+  "event_id": "EC42",
+  "event_name": "Conversational Capital Summit 2027",
+  "start_date": "2027-04-29",
+  "end_date": "2027-04-30",
+  "date_display": "Apr 29-30",
+  "quarter": "Q2",
+  "month": "4",
+  "city": "Barcelona",
+  "country": "Spain",
+  "region": "Europe",
+  "category": "Voice AI & Speech Tech",
+  "format": "Hybrid",
+  "registration_status": "Register interest",
+  "cfp_deadline": "",
+  "audience_focus": "Conversation Design Institute executive summit on conversational AI strategy and trust",
+  "official_url": "https://conversationalcapital.cx/",
+  "verified_date": "2026-12-21",
+  "notes": "Norrsken House Barcelona; Day 1 invite-only, Day 2 public + livestream"
  },
  {
   "event_id": "EC18",
@@ -356,7 +436,7 @@
   "cfp_deadline": "Closed",
   "audience_focus": "Flagship IEEE conference on acoustics, speech, audio, and signal processing",
   "official_url": "https://2027.ieeeicassp.org/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Core global venue for speech processing papers"
  },
  {
@@ -376,7 +456,7 @@
   "cfp_deadline": "",
   "audience_focus": "Clinical voice AI, voice biomarkers, and healthcare speech hackathon",
   "official_url": "https://bridge2ai.org/event/voice-ai-symposium-hackathon-2027/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Symposium May 17-18; hackathon May 19"
  },
  {
@@ -396,8 +476,28 @@
   "cfp_deadline": "",
   "audience_focus": "Enterprise CX AI and contact center leadership (formerly NiCE Interactions)",
   "official_url": "https://www.nice.com/websites/nice-world",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Walt Disney World Swan and Dolphin Resort"
+ },
+ {
+  "event_id": "EC43",
+  "event_name": "NAACL-HLT 2027",
+  "start_date": "2027-06-01",
+  "end_date": "2027-06-05",
+  "date_display": "Jun 1-5",
+  "quarter": "Q2",
+  "month": "6",
+  "city": "San Francisco",
+  "country": "US",
+  "region": "North America",
+  "category": "Speech & Audio Research",
+  "format": "In-person",
+  "registration_status": "Registration TBA",
+  "cfp_deadline": "Closed",
+  "audience_focus": "Americas ACL conference on NLP, spoken dialogue, and multimodal language research",
+  "official_url": "https://2027.naacl.org/",
+  "verified_date": "2026-12-21",
+  "notes": "ARR commitment Dec 23, 2026; notifications Feb 10, 2027"
  },
  {
   "event_id": "EC21",
@@ -416,7 +516,7 @@
   "cfp_deadline": "",
   "audience_focus": "Azure AI Speech, Copilot voice, and enterprise AI developer platform",
   "official_url": "https://build.microsoft.com/en-US/home",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Returns to San Francisco for 2027"
  },
  {
@@ -436,7 +536,7 @@
   "cfp_deadline": "",
   "audience_focus": "Largest global contact center event (6,000+ attendees) with voice AI tracks",
   "official_url": "https://www.customermanagementpractice.com/cmp-events/ccw/las-vegas/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Caesars Forum, Las Vegas"
  },
  {
@@ -456,8 +556,28 @@
   "cfp_deadline": "Speaker apps open",
   "audience_focus": "APAC enterprise conversational AI, voice assistants, and CX deployments",
   "official_url": "https://confx-conversationalai.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "2nd annual Singapore edition"
+ },
+ {
+  "event_id": "EC44",
+  "event_name": "CACES Asia 2027 (Jakarta)",
+  "start_date": "2027-07-15",
+  "end_date": "2027-07-15",
+  "date_display": "Jul 15",
+  "quarter": "Q3",
+  "month": "7",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "region": "Asia-Pacific",
+  "category": "Voice AI & Speech Tech",
+  "format": "In-person",
+  "registration_status": "Registration open",
+  "cfp_deadline": "",
+  "audience_focus": "4th annual Conversational AI & CX Summit Indonesia on enterprise virtual assistants",
+  "official_url": "https://conversationaltechsummitasia.com/",
+  "verified_date": "2026-12-21",
+  "notes": "Jakarta, Indonesia (venue TBA)"
  },
  {
   "event_id": "EC24",
@@ -476,7 +596,7 @@
   "cfp_deadline": "Jan 22, 2027",
   "audience_focus": "Core machine learning research including audio and speech foundation models",
   "official_url": "https://icml.cc/Conferences/2027",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Riocentro; abstracts due Jan 14, full papers Jan 22"
  },
  {
@@ -496,7 +616,7 @@
   "cfp_deadline": "",
   "audience_focus": "Voice AI and RTC developers, FreeSWITCH/SignalWire, and Coder Games",
   "official_url": "https://www.cluecon.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "InterContinental Chicago"
  },
  {
@@ -516,8 +636,28 @@
   "cfp_deadline": "Open (ARR)",
   "audience_focus": "65th Annual Meeting on computational linguistics and spoken dialogue",
   "official_url": "https://2027.aclweb.org/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Kyoto, Japan"
+ },
+ {
+  "event_id": "EC45",
+  "event_name": "CACES Asia 2027 (Singapore)",
+  "start_date": "2027-08-20",
+  "end_date": "2027-08-20",
+  "date_display": "Aug 20",
+  "quarter": "Q3",
+  "month": "8",
+  "city": "Singapore",
+  "country": "Singapore",
+  "region": "Asia-Pacific",
+  "category": "Voice AI & Speech Tech",
+  "format": "In-person",
+  "registration_status": "Registration open",
+  "cfp_deadline": "",
+  "audience_focus": "3rd annual Conversational AI & CX Summit Singapore on live voice and agentic AI",
+  "official_url": "https://conversationaltechsummitasia.com/",
+  "verified_date": "2026-12-21",
+  "notes": "Singapore (venue TBA)"
  },
  {
   "event_id": "EC27",
@@ -536,7 +676,7 @@
   "cfp_deadline": "TBA",
   "audience_focus": "Spoken dialogue systems, turn-taking, and conversational interaction research",
   "official_url": "https://www.sigdial.org/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Follows ACL 2027 in Japan"
  },
  {
@@ -556,7 +696,7 @@
   "cfp_deadline": "Feb 9, 2027",
   "audience_focus": "Premier global speech science and technology conference (first in South America)",
   "official_url": "https://interspeech2027.org/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Portal opens Jan 19; papers due Feb 9, 2027"
  },
  {
@@ -576,7 +716,7 @@
   "cfp_deadline": "",
   "audience_focus": "Enterprise CX, Genesys Cloud AI, and voice agent orchestration",
   "official_url": "https://www.genesys.com/xperience",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Wynn Las Vegas"
  },
  {
@@ -596,7 +736,7 @@
   "cfp_deadline": "Apr 1, 2027",
   "audience_focus": "Speech synthesis (TTS) research workshop plus Blizzard Challenge evaluation",
   "official_url": "https://nilc-nlp.github.io/ssw-2027/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Interspeech satellite; SSW14 Sep 6-8, Blizzard Sep 9"
  },
  {
@@ -616,7 +756,7 @@
   "cfp_deadline": "TBA",
   "audience_focus": "IEEE biennial workshop on audio, acoustics, and speech signal processing",
   "official_url": "https://waspaa.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "First European edition in WASPAA history"
  },
  {
@@ -636,7 +776,7 @@
   "cfp_deadline": "",
   "audience_focus": "European CX executives, contact center AI, and voice automation",
   "official_url": "https://europe.customercontactweekdigital.com/events-ccweurope",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Taets Art and Event Park, Amsterdam"
  },
  {
@@ -656,7 +796,7 @@
   "cfp_deadline": "",
   "audience_focus": "North American contact center operations, QA, and voice AI deployments",
   "official_url": "https://www.customermanagementpractice.com/cmp-events/ccw/nashville/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Music City Center, Nashville"
  },
  {
@@ -676,7 +816,7 @@
   "cfp_deadline": "",
   "audience_focus": "Unified Enterprise Connect + ICMI flagship for enterprise voice, UC, and CX",
   "official_url": "https://icmievents.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "MGM Grand; replaces standalone March Enterprise Connect"
  },
  {
@@ -696,7 +836,7 @@
   "cfp_deadline": "",
   "audience_focus": "6th annual Conversational AI & Customer Experience Summit in Munich",
   "official_url": "https://conversationaltechsummit.com/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Munich, Germany"
  },
  {
@@ -716,7 +856,7 @@
   "cfp_deadline": "",
   "audience_focus": "UK and European contact center buyers and voice AI vendors (ExCeL London)",
   "official_url": "https://www.callandcontactcentreexpo.co.uk/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Formerly Call & Contact Centre Expo"
  },
  {
@@ -736,7 +876,7 @@
   "cfp_deadline": "",
   "audience_focus": "Cloud and voice AI builders covering Amazon Connect, Nova Sonic, and Bedrock",
   "official_url": "https://aws.amazon.com/events/reinvent/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Dates confirmed on AWS re:Invent site; venue TBC"
  },
  {
@@ -756,7 +896,7 @@
   "cfp_deadline": "Apr 21, 2027",
   "audience_focus": "Merged IEEE ASRU + SLT flagship on audio, speech, and language intelligence",
   "official_url": "https://2027.ieeeasli.org/",
-  "verified_date": "2026-12-19",
+  "verified_date": "2026-12-21",
   "notes": "Marina Bay Sands; regular papers due Apr 21, 2027"
  }
 ]

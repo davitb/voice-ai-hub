@@ -210,6 +210,20 @@
   "post_money_valuation_usd_b": ""
  },
  {
+  "company": "Contented",
+  "date_announced": "2026-02-11",
+  "round": "Seed",
+  "amount_usd_m": "2.5",
+  "lead_investors": "Altered Capital",
+  "layer": "Apps",
+  "category": "Voice-first apps",
+  "subcategory": "Transcription and meeting notes",
+  "hq_country": "New Zealand",
+  "one_line_what_they_do": "AI meeting transcription tool that converts recorded video and in-person meetings into structured compliance and business documents (NZD 4.1M)",
+  "source_url": "https://www.reseller.co.nz/article/4130365/christchurch-startup-contented-raises-4-1m-in-funding.html",
+  "post_money_valuation_usd_b": ""
+ },
+ {
   "company": "Jump",
   "date_announced": "2026-02-20",
   "round": "Series B",
@@ -336,6 +350,20 @@
   "post_money_valuation_usd_b": ""
  },
  {
+  "company": "Avoca",
+  "date_announced": "2026-04-27",
+  "round": "Series B",
+  "amount_usd_m": "undisclosed",
+  "lead_investors": "Meritech Capital; General Catalyst",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Vertical: home services",
+  "hq_country": "US",
+  "one_line_what_they_do": "AI voice and workflow agents that answer calls, book jobs and follow up on estimates for home service businesses ($125M+ total across Seed, Series A and Series B)",
+  "source_url": "https://www.prnewswire.com/news-releases/avoca-raises-125m-at-1b-valuation-to-power-americas-services-economy-with-ai-302753962.html",
+  "post_money_valuation_usd_b": "1"
+ },
+ {
   "company": "Sierra",
   "date_announced": "2026-05-04",
   "round": "Not stated",
@@ -448,6 +476,20 @@
   "post_money_valuation_usd_b": ""
  },
  {
+  "company": "Telepatia",
+  "date_announced": "2026-06-17",
+  "round": "Series A",
+  "amount_usd_m": "33",
+  "lead_investors": "Andreessen Horowitz",
+  "layer": "Apps",
+  "category": "Voice-first apps",
+  "subcategory": "Clinical scribes",
+  "hq_country": "Colombia",
+  "one_line_what_they_do": "Ambient AI clinical scribe and clinical decision support platform for hospitals across Latin America",
+  "source_url": "https://a16z.com/announcement/investing-in-telepatia/",
+  "post_money_valuation_usd_b": ""
+ },
+ {
   "company": "Prosper AI",
   "date_announced": "2026-06-22",
   "round": "Series A",
@@ -501,6 +543,20 @@
   "hq_country": "US",
   "one_line_what_they_do": "Simulation, testing and monitoring for voice agents",
   "source_url": "https://www.prnewswire.com/news-releases/coval-raises-28-million-series-a-to-define-safety-and-reliability-for-autonomous-voice-agents-302808740.html",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Kotoba",
+  "date_announced": "2026-06-24",
+  "round": "Seed (extension)",
+  "amount_usd_m": "10",
+  "lead_investors": "Kindred Ventures",
+  "layer": "Models",
+  "category": "Speech models",
+  "subcategory": "Speech-to-speech / full duplex",
+  "hq_country": "US / Japan",
+  "one_line_what_they_do": "Proprietary Koto speech-to-speech, STT and TTS models for East Asian languages across cloud and on-device ($23M total raised)",
+  "source_url": "https://site.kotoba.tech/news/kotoba-raises-10m-to-build-the-voice-ai-platform-for-east-asia",
   "post_money_valuation_usd_b": ""
  },
  {
@@ -1400,6 +1456,34 @@
   "post_money_valuation_usd_b": ""
  },
  {
+  "company": "Khal",
+  "date_announced": "2026-12-01",
+  "round": "Seed",
+  "amount_usd_m": "1.8",
+  "lead_investors": "Big Bets",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Horizontal CX agents",
+  "hq_country": "Brazil",
+  "one_line_what_they_do": "Voice and omnichannel AI agents for enterprise contact centers in Brazil, priced per resolved outcome (BRL 10M)",
+  "source_url": "https://khal.ai/en/newsroom/2026-12-01-khal-rodada-seed-big-bets",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Tacit",
+  "date_announced": "2026-12-01",
+  "round": "Not stated",
+  "amount_usd_m": "68.5",
+  "lead_investors": "Celesta Capital",
+  "layer": "Hardware",
+  "category": "Hardware",
+  "subcategory": "Wearables",
+  "hq_country": "US",
+  "one_line_what_they_do": "Silent-speech headphones that use low-power radio sensors to turn silently mouthed words into text, commands or synthesized voice ($93.5M total raised)",
+  "source_url": "https://insidebci.com/market/2026-12-03-tacit-93-5-million-silent-speech-headphones-radio-sensing-benster-wilson-braingate/",
+  "post_money_valuation_usd_b": ""
+ },
+ {
   "company": "Roger Healthcare",
   "date_announced": "2026-12-03",
   "round": "Series A",
@@ -1414,6 +1498,34 @@
   "post_money_valuation_usd_b": ""
  },
  {
+  "company": "Blunetic",
+  "date_announced": "2026-12-03",
+  "round": "Pre-seed",
+  "amount_usd_m": "0.8",
+  "lead_investors": "Haatch",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "AI receptionists",
+  "hq_country": "UK",
+  "one_line_what_they_do": "AI receptionist and customer support agents that answer calls and messages 24/7 for UK small businesses (GBP 585K)",
+  "source_url": "https://blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Channel Corporation",
+  "date_announced": "2026-12-03",
+  "round": "Growth",
+  "amount_usd_m": "22.7",
+  "lead_investors": "Not stated",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Horizontal CX agents",
+  "hq_country": "South Korea",
+  "one_line_what_they_do": "Customer service platform Channel Talk with chat agent Alf and phone voice AI agent Voice Alf (KRW 30B)",
+  "source_url": "https://en.sedaily.com/business/2026/12/03/channel-corp-raises-30-billion-won-to-expand-global-business",
+  "post_money_valuation_usd_b": ""
+ },
+ {
   "company": "Tuner",
   "date_announced": "2026-12-07",
   "round": "Pre-seed",
@@ -1425,6 +1537,20 @@
   "hq_country": "UK",
   "one_line_what_they_do": "Testing and production monitoring for voice agents",
   "source_url": "https://usetuner.ai/blog/tuner-raises-1.5m-to-help-companies-build-voice-agents-people-can-count-on",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Color",
+  "date_announced": "2026-12-07",
+  "round": "Seed",
+  "amount_usd_m": "10",
+  "lead_investors": "NFX",
+  "layer": "Apps",
+  "category": "Voice-first apps",
+  "subcategory": "Personal assistant",
+  "hq_country": "US",
+  "one_line_what_they_do": "Proactive voice-first personal AI assistant that anticipates tasks across email, calendars and apps ($12.5M total raised)",
+  "source_url": "https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/",
   "post_money_valuation_usd_b": ""
  },
  {
@@ -1470,6 +1596,20 @@
   "post_money_valuation_usd_b": ""
  },
  {
+  "company": "Familiar Labs",
+  "date_announced": "2026-12-09",
+  "round": "Pre-seed",
+  "amount_usd_m": "undisclosed",
+  "lead_investors": "Not stated",
+  "layer": "Models",
+  "category": "Speech models",
+  "subcategory": "Speech-to-speech / full duplex",
+  "hq_country": "US",
+  "one_line_what_they_do": "Full-duplex speech models for outbound voice agents, with a recipe to turn open-source text LLMs into duplex speech models",
+  "source_url": "https://www.bmwiventures.com/news/voice-interactions-that-feel-familiar-why-we-invested-in-familiar-labs",
+  "post_money_valuation_usd_b": ""
+ },
+ {
   "company": "Digloss",
   "date_announced": "2026-12-10",
   "round": "Series A",
@@ -1481,6 +1621,90 @@
   "hq_country": "Japan",
   "one_line_what_they_do": "AI that makes outbound B2B sales calls and gets past reception (JPY 300M)",
   "source_url": "https://dgloss.co.jp/19864/",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Zoomlogi",
+  "date_announced": "2026-12-10",
+  "round": "Seed and Series A",
+  "amount_usd_m": "28",
+  "lead_investors": "Flare Capital Partners; General Catalyst",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Vertical: logistics",
+  "hq_country": "US",
+  "one_line_what_they_do": "AI voice and support agents that call couriers, warehouses and patients to manage critical healthcare shipments",
+  "source_url": "https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Vaani AI Research",
+  "date_announced": "2026-12-14",
+  "round": "Strategic",
+  "amount_usd_m": "1",
+  "lead_investors": "Bajaj Finance (Finserv Intelligence)",
+  "layer": "Models",
+  "category": "Speech models",
+  "subcategory": "Speech-to-speech / full duplex",
+  "hq_country": "India",
+  "one_line_what_they_do": "Full-duplex multilingual speech models and enterprise voice agent orchestration across 22+ Indian languages",
+  "source_url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/bajaj-finance-invests-1-mn-in-vaani-ai-research-for-multilingual-voice-ai/136778802",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Arul Health",
+  "date_announced": "2026-12-15",
+  "round": "Pre-seed",
+  "amount_usd_m": "2.1",
+  "lead_investors": "Redesign Health",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Vertical: healthcare",
+  "hq_country": "US",
+  "one_line_what_they_do": "AI care navigator that helps patients handle appointments, billing, financial aid and rides by phone and text",
+  "source_url": "https://arulhealth.com/blog/arul-health-raises",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "One100",
+  "date_announced": "2026-12-16",
+  "round": "Pre-seed",
+  "amount_usd_m": "2.2",
+  "lead_investors": "Not stated",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Vertical: healthcare",
+  "hq_country": "Austria",
+  "one_line_what_they_do": "AI phone assistant that answers patient calls, books appointments and handles prescriptions for clinics and hospitals (EUR 2M)",
+  "source_url": "https://diemacher.at/von-0-auf-120-kunden-in-zehn-monaten-die-hokify-gruender-holen-2-mio-euro-fuer-ihre-gesundheits-ki-one100/",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "SuperDial",
+  "date_announced": "2026-12-16",
+  "round": "Series B",
+  "amount_usd_m": "38.5",
+  "lead_investors": "N47",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Vertical: healthcare",
+  "hq_country": "US",
+  "one_line_what_they_do": "Healthcare voice AI agents that call insurers for benefits verification, prior authorization and claims follow-up (equity and venture debt)",
+  "source_url": "https://techfundingnews.com/n47-leads-38-5m-series-b-for-superdials-healthcare-ai-agents-to-cut-insurance-calls/",
+  "post_money_valuation_usd_b": ""
+ },
+ {
+  "company": "Ellipsis Health",
+  "date_announced": "2026-12-17",
+  "round": "Series B",
+  "amount_usd_m": "70",
+  "lead_investors": "CVS Health Ventures; Salesforce",
+  "layer": "Apps",
+  "category": "CX and contact center apps",
+  "subcategory": "Vertical: healthcare",
+  "hq_country": "US",
+  "one_line_what_they_do": "Voice AI care management agent Sage that calls patients for post-discharge follow-up, chronic care and care navigation",
+  "source_url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
   "post_money_valuation_usd_b": ""
  }
 ]
