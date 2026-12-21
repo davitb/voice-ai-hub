@@ -15,16 +15,6 @@ Each dataset is available as an HTML table (readable without JavaScript), a CSV 
 - [Real-time Voice Deepfake Detection Tracker](https://data.voice-ai-newsletter.krisp.ai/voice-deepfake/): List pricing, latency, telephony robustness and accuracy for commercial and open-weight voice deepfake detectors across public benchmarks. 35 rows, updated Dec 20, 2026. CSV: https://data.voice-ai-newsletter.krisp.ai/data/voice-deepfake.csv . JSON: https://data.voice-ai-newsletter.krisp.ai/data/voice-deepfake.json . Canonical article: https://voice-ai-newsletter.krisp.ai/p/real-time-voice-deepfake-detection-tracker
 - [Live Voice AI Events Calendar (2027)](https://data.voice-ai-newsletter.krisp.ai/events/): Verified 2027 Voice AI conferences, developer summits, speech research venues and contact center events worldwide. 45 rows, updated Dec 21, 2026. CSV: https://data.voice-ai-newsletter.krisp.ai/data/events.csv . JSON: https://data.voice-ai-newsletter.krisp.ai/data/events.json . Canonical article: https://voice-ai-newsletter.krisp.ai/p/live-voice-ai-events-calendar
 
-## The Voice AI Frontier Index
-
-- [The Voice AI Frontier Index](https://data.voice-ai-newsletter.krisp.ai/frontier-index/): Cross-benchmark ELO ratings, 95% confidence intervals, and price/latency frontiers across 27 independent voice AI benchmarks. Updated Mondays. 27 ranked STT models, 33 ranked TTS models, 28 ranked S2S models, updated Dec 21, 2026.
-- Results JSON: https://data.voice-ai-newsletter.krisp.ai/frontier-index/results/frontier_index_latest.json
-- STT CSV: https://data.voice-ai-newsletter.krisp.ai/frontier-index/results/stt_bt_summary.csv
-- TTS CSV: https://data.voice-ai-newsletter.krisp.ai/frontier-index/results/tts_bt_summary.csv
-- S2S CSV: https://data.voice-ai-newsletter.krisp.ai/frontier-index/results/s2s_bt_summary.csv
-- Open-source reproduction script (MIT): https://github.com/davitb/voice-ai-hub/tree/main/frontier-index
-- Frontier Index card (PNG): https://data.voice-ai-newsletter.krisp.ai/frontier-index/frontier-card.png
-
 ## Optional
 
 - [Voice AI Newsletter](https://voice-ai-newsletter.krisp.ai): weekly voice AI newsletter with analysis and charts

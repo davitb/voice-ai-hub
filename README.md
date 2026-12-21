@@ -4,16 +4,6 @@ Open, machine-readable datasets behind the 8 live [Voice AI Newsletter](https://
 Each dataset has a searchable HTML table, the raw CSV and JSON, and a link to the full analysis and charts on the newsletter.
 All datasets are refreshed every Monday.
 
-## The Voice AI Frontier Index
-
-[The Voice AI Frontier Index](frontier-index/) is the open, reproducible cross-benchmark rating behind Voice AI Newsletter's Frontier Index: Equal-Weighted Bradley-Terry ELO across 27 independent boards (9 STT, 9 TTS, 9 S2S), with 95% bootstrap confidence intervals and price and latency Pareto frontiers.
-
-- Code and docs: [frontier-index/](frontier-index/) ([README](frontier-index/README.md))
-- Reproduce: `pip install -r frontier-index/requirements.txt && python frontier-index/run_frontier_bt.py`
-- Latest results: [frontier_index_latest.json](frontier-index/results/frontier_index_latest.json)
-- Data hub page: [https://data.voice-ai-newsletter.krisp.ai/frontier-index/](https://data.voice-ai-newsletter.krisp.ai/frontier-index/)
-- License: MIT for code, CC BY 4.0 for data and results
-
 ## Datasets
 
 | Dataset | Rows | Table | CSV | JSON | Analysis |
