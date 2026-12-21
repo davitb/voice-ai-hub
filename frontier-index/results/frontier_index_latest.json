@@ -3,7 +3,7 @@
   "publisher": "Voice AI Newsletter",
   "url": "https://voice-ai-newsletter.krisp.ai/",
   "code": "https://github.com/davitb/voice-ai-hub/tree/main/frontier-index",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "method": {
     "rating": "Equal-Weighted Bradley-Terry",
     "lambda_l2": 1e-06,
@@ -220,7 +220,7 @@
       "winners": {
         "best_quality": {
           "model": "Google Gemini 3.8 Flash TTS (preview)",
-          "elo": 1561,
+          "elo": 1550,
           "boards_covered": "6/9",
           "statistically_tied_with_top": [
             "Google Gemini 3.8 Flash-Lite TTS (preview)",
@@ -229,45 +229,45 @@
         },
         "best_value": {
           "model": "Mistral Voxtral Mini TTS 3",
-          "elo": 1342,
+          "elo": 1332,
           "price_usd_per_hour": 0.65,
-          "value_score_elo_above_1000_per_usd": 526.4
+          "value_score_elo_above_1000_per_usd": 510.7
         },
         "fastest": {
-          "model": "Gradium TTS",
-          "elo": 1148,
-          "latency_ms": 76
+          "model": "Inworld Realtime TTS-2 Flash",
+          "elo": 1229,
+          "latency_ms": 78
         }
       },
       "top_ranked": [
         {
           "rank": 1,
           "model": "Google Gemini 3.8 Flash TTS (preview)",
-          "elo": 1561,
-          "ci_low": 1483,
-          "ci_high": 1739,
+          "elo": 1550,
+          "ci_low": 1467,
+          "ci_high": 1722,
           "boards_covered": "6/9",
           "tied_with_top": true,
           "price_usd_per_hour": 1.633,
-          "latency_ms": 590
+          "latency_ms": 593
         },
         {
           "rank": 2,
           "model": "Google Gemini 3.8 Flash-Lite TTS (preview)",
-          "elo": 1545,
-          "ci_low": 1473,
-          "ci_high": 1716,
+          "elo": 1535,
+          "ci_low": 1470,
+          "ci_high": 1717,
           "boards_covered": "6/9",
           "tied_with_top": true,
           "price_usd_per_hour": 1.093,
-          "latency_ms": 286
+          "latency_ms": 290
         },
         {
           "rank": 3,
           "model": "Alibaba Qwen-Audio-3.1-TTS-Plus",
-          "elo": 1424,
-          "ci_low": 1316,
-          "ci_high": 1707,
+          "elo": 1415,
+          "ci_low": 1287,
+          "ci_high": 1664,
           "boards_covered": "3/9",
           "tied_with_top": true,
           "price_usd_per_hour": 1.5,
@@ -276,9 +276,9 @@
         {
           "rank": 4,
           "model": "ElevenLabs Eleven v4",
-          "elo": 1401,
-          "ci_low": 1345,
-          "ci_high": 1587,
+          "elo": 1393,
+          "ci_low": 1329,
+          "ci_high": 1571,
           "boards_covered": "6/9",
           "tied_with_top": false,
           "price_usd_per_hour": 4.0,
@@ -287,9 +287,9 @@
         {
           "rank": 5,
           "model": "Fish Audio S3 Pro",
-          "elo": 1373,
-          "ci_low": 1275,
-          "ci_high": 1564,
+          "elo": 1360,
+          "ci_low": 1279,
+          "ci_high": 1559,
           "boards_covered": "3/9",
           "tied_with_top": false,
           "price_usd_per_hour": 0.75,
@@ -297,58 +297,58 @@
         },
         {
           "rank": 6,
-          "model": "Smallest.ai Lightning v3.1 Pro",
-          "elo": 1349,
-          "ci_low": 1263,
-          "ci_high": 1564,
-          "boards_covered": "5/9",
-          "tied_with_top": false,
-          "price_usd_per_hour": 0.975,
-          "latency_ms": 187
-        },
-        {
-          "rank": 7,
           "model": "Ant Group Ming-3.0-tts",
-          "elo": 1348,
-          "ci_low": 1259,
-          "ci_high": 1532,
+          "elo": 1339,
+          "ci_low": 1251,
+          "ci_high": 1512,
           "boards_covered": "3/9",
           "tied_with_top": false,
           "price_usd_per_hour": null,
           "latency_ms": 3653
         },
         {
+          "rank": 7,
+          "model": "Smallest.ai Lightning v3.1 Pro",
+          "elo": 1338,
+          "ci_low": 1262,
+          "ci_high": 1533,
+          "boards_covered": "5/9",
+          "tied_with_top": false,
+          "price_usd_per_hour": 0.975,
+          "latency_ms": 188
+        },
+        {
           "rank": 8,
           "model": "MiniMax Speech 2.8 HD",
-          "elo": 1346,
-          "ci_low": 1217,
-          "ci_high": 1532,
+          "elo": 1337,
+          "ci_low": 1206,
+          "ci_high": 1519,
           "boards_covered": "4/9",
           "tied_with_top": false,
           "price_usd_per_hour": 5.0,
-          "latency_ms": 448
+          "latency_ms": 454
         },
         {
           "rank": 9,
           "model": "Mistral Voxtral Mini TTS 3",
-          "elo": 1342,
-          "ci_low": 1257,
-          "ci_high": 1521,
+          "elo": 1332,
+          "ci_low": 1236,
+          "ci_high": 1501,
           "boards_covered": "4/9",
           "tied_with_top": false,
           "price_usd_per_hour": 0.65,
-          "latency_ms": 536
+          "latency_ms": 524
         },
         {
           "rank": 10,
           "model": "ElevenLabs Eleven v4 Turbo",
-          "elo": 1336,
-          "ci_low": 1275,
-          "ci_high": 1506,
+          "elo": 1326,
+          "ci_low": 1262,
+          "ci_high": 1483,
           "boards_covered": "7/9",
           "tied_with_top": false,
           "price_usd_per_hour": 2.0,
-          "latency_ms": 188
+          "latency_ms": 189
         }
       ]
     },

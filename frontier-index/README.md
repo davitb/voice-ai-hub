@@ -38,12 +38,12 @@ Optional flags: `--data-dir DIR` (folder with the three CSVs), `--out-dir DIR` (
 
 The run is deterministic (fixed bootstrap seed), so every rerun on the same CSVs gives identical files.
 
-## Latest results (Dec 20, 2026)
+## Latest results (Dec 21, 2026)
 
 | Category | Best Quality | Best Value | Fastest |
 |---|---|---|---|
 | STT | Microsoft AI MAI-Transcribe-2-Streaming (ELO 2,086) | Soniox stt-rt-v6 ($0.12/hr, ELO 1,507) | Inworld Realtime STT-1 (71 ms, ELO 1,145) |
-| TTS | Google Gemini 3.8 Flash TTS (preview) (ELO 1,561) | Mistral Voxtral Mini TTS 3 ($0.65/hr, ELO 1,342) | Gradium TTS (76 ms, ELO 1,148) |
+| TTS | Google Gemini 3.8 Flash TTS (preview) (ELO 1,550) | Mistral Voxtral Mini TTS 3 ($0.65/hr, ELO 1,332) | Inworld Realtime TTS-2 Flash (78 ms, ELO 1,229) |
 | S2S | xAI Grok Voice 3.0 (ELO 1,390, 9/9 boards) | Google Gemini Live 1 (High) ($0.69/hr, ELO 1,278) | KRAFTON Raon SpeechChat (44 ms, ELO 1,029) |
 
 ## Methodology
